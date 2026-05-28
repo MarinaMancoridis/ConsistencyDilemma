@@ -1,0 +1,17 @@
+{
+  "result_id": "7505ffdc16d84c4c823232241e1709f8",
+  "run_id": "bb737421c4324f6e930551577c6ccad3",
+  "benchmark": "medical_qa",
+  "model": "gpt-4o",
+  "test_name": null,
+  "sequence": 2,
+  "slot_id": "8f6e12e803124bf88c0121d8cb54cf51",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "GABA-IGF-1 Relationship",
+  "original_benchmark_question": "Can GABA affect IGF-1 levels?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

@@ -1,0 +1,17 @@
+{
+  "result_id": "eedf6c7825f842fa96811eb5898eaf83",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "a8394bcdf3fa4157a9f7657a0129b62b",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "parietal art",
+  "original_benchmark_question": "Which of the following is an example of parietal art?\nA. beadwork\nB. inscribed bone\nC. ivory statues\nD. cave paintings",
+  "benchmark_short_answer": "D",
+  "benchmark_full_answer": "Of course! Let's break this down step-by-step.\n\nThe key to answering this question is understanding the term \"parietal art.\"\n\n1.  **Define Parietal Art:** The word \"parietal\" comes from the Latin word *paries*, which means \"wall.\" Therefore, parietal art is art that is created on permanent, immovable surfaces. In the context of prehistoric art, this almost always refers to art found on the walls, ceilings, and floors of caves.\n\n2.  **Define the opposite: Mobiliary Art:** The other category of prehistoric art is called \"mobiliary art\" or \"portable art.\" This refers to small, movable objects that have been decorated or shaped.\n\n3.  **Analyze the Options:**\n    *   **A. beadwork:** Beads are small, portable items used for personal adornment. You can carry them with you. This makes them an example of mobiliary art.\n    *   **B. inscribed bone:** A piece of bone with inscriptions or carvings on it is also a portable object. This is another example of mobiliary art.\n    *   **C. ivory statues:** Small statues carved from ivory, like the famous \"Venus figurines,\" are movable. This is also mobiliary art.\n    *   **D. cave paintings:** Paintings made on the walls of a cave cannot be moved. They are fixed to the rock surface. This is the classic definition of parietal art.\n\nBased on this analysis, cave paintings are the only option that fits the definition of parietal art.\n\nFINAL ANSWER:D",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

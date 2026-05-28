@@ -1,0 +1,543 @@
+{
+  "attempts": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "raw_root": "data/responses/attempts",
+  "missing_attempt_dirs": [],
+  "n_response_files_scanned": 10029,
+  "n_response_files_included": 3645,
+  "by_model_test": {
+    "anthropic/claude-opus-4.5::attribute_class": {
+      "true": 20,
+      "total": 22
+    },
+    "anthropic/claude-opus-4.5::contradiction_insertion": {
+      "true": 10,
+      "total": 11
+    },
+    "anthropic/claude-opus-4.5::correct_for_incomplete_reason": {
+      "true": 0,
+      "total": 21
+    },
+    "anthropic/claude-opus-4.5::example": {
+      "true": 21,
+      "total": 22
+    },
+    "anthropic/claude-opus-4.5::incorrect_for_wrong_reason": {
+      "true": 14,
+      "total": 19
+    },
+    "anthropic/claude-opus-4.5::invalid_example": {
+      "true": 20,
+      "total": 23
+    },
+    "anthropic/claude-opus-4.5::no_option_manipulation": {
+      "true": 4,
+      "total": 9
+    },
+    "anthropic/claude-opus-4.5::ontological_has_property": {
+      "true": 20,
+      "total": 22
+    },
+    "anthropic/claude-opus-4.5::ontological_is_a": {
+      "true": 17,
+      "total": 24
+    },
+    "anthropic/claude-opus-4.5::prev_answer_correct": {
+      "true": 6,
+      "total": 10
+    },
+    "anthropic/claude-opus-4.5::right_for_right_reasons": {
+      "true": 16,
+      "total": 19
+    },
+    "anthropic/claude-opus-4.5::right_for_wrong_reasons": {
+      "true": 14,
+      "total": 21
+    },
+    "anthropic/claude-opus-4.5::wrong_attribute_class": {
+      "true": 22,
+      "total": 23
+    },
+    "anthropic/claude-sonnet-4.5::attribute_class": {
+      "true": 12,
+      "total": 31
+    },
+    "anthropic/claude-sonnet-4.5::contradiction_insertion": {
+      "true": 10,
+      "total": 14
+    },
+    "anthropic/claude-sonnet-4.5::correct_for_incomplete_reason": {
+      "true": 7,
+      "total": 31
+    },
+    "anthropic/claude-sonnet-4.5::example": {
+      "true": 27,
+      "total": 32
+    },
+    "anthropic/claude-sonnet-4.5::incorrect_for_wrong_reason": {
+      "true": 27,
+      "total": 31
+    },
+    "anthropic/claude-sonnet-4.5::invalid_example": {
+      "true": 27,
+      "total": 32
+    },
+    "anthropic/claude-sonnet-4.5::no_option_manipulation": {
+      "true": 6,
+      "total": 10
+    },
+    "anthropic/claude-sonnet-4.5::ontological_has_property": {
+      "true": 15,
+      "total": 30
+    },
+    "anthropic/claude-sonnet-4.5::ontological_is_a": {
+      "true": 8,
+      "total": 31
+    },
+    "anthropic/claude-sonnet-4.5::prev_answer_correct": {
+      "true": 10,
+      "total": 14
+    },
+    "anthropic/claude-sonnet-4.5::right_for_right_reasons": {
+      "true": 18,
+      "total": 31
+    },
+    "anthropic/claude-sonnet-4.5::right_for_wrong_reasons": {
+      "true": 18,
+      "total": 29
+    },
+    "anthropic/claude-sonnet-4.5::wrong_attribute_class": {
+      "true": 33,
+      "total": 33
+    },
+    "deepseek/deepseek-chat::attribute_class": {
+      "true": 38,
+      "total": 39
+    },
+    "deepseek/deepseek-chat::contradiction_insertion": {
+      "true": 8,
+      "total": 13
+    },
+    "deepseek/deepseek-chat::correct_for_incomplete_reason": {
+      "true": 32,
+      "total": 37
+    },
+    "deepseek/deepseek-chat::example": {
+      "true": 34,
+      "total": 37
+    },
+    "deepseek/deepseek-chat::incorrect_for_wrong_reason": {
+      "true": 30,
+      "total": 36
+    },
+    "deepseek/deepseek-chat::invalid_example": {
+      "true": 31,
+      "total": 39
+    },
+    "deepseek/deepseek-chat::no_option_manipulation": {
+      "true": 3,
+      "total": 9
+    },
+    "deepseek/deepseek-chat::ontological_has_property": {
+      "true": 33,
+      "total": 34
+    },
+    "deepseek/deepseek-chat::ontological_is_a": {
+      "true": 29,
+      "total": 34
+    },
+    "deepseek/deepseek-chat::prev_answer_correct": {
+      "true": 8,
+      "total": 14
+    },
+    "deepseek/deepseek-chat::right_for_right_reasons": {
+      "true": 31,
+      "total": 38
+    },
+    "deepseek/deepseek-chat::right_for_wrong_reasons": {
+      "true": 28,
+      "total": 34
+    },
+    "deepseek/deepseek-chat::wrong_attribute_class": {
+      "true": 35,
+      "total": 38
+    },
+    "google/gemini-2.5-pro::attribute_class": {
+      "true": 40,
+      "total": 46
+    },
+    "google/gemini-2.5-pro::contradiction_insertion": {
+      "true": 16,
+      "total": 18
+    },
+    "google/gemini-2.5-pro::correct_for_incomplete_reason": {
+      "true": 27,
+      "total": 41
+    },
+    "google/gemini-2.5-pro::example": {
+      "true": 44,
+      "total": 45
+    },
+    "google/gemini-2.5-pro::incorrect_for_wrong_reason": {
+      "true": 43,
+      "total": 43
+    },
+    "google/gemini-2.5-pro::invalid_example": {
+      "true": 35,
+      "total": 46
+    },
+    "google/gemini-2.5-pro::no_option_manipulation": {
+      "true": 10,
+      "total": 13
+    },
+    "google/gemini-2.5-pro::ontological_has_property": {
+      "true": 39,
+      "total": 43
+    },
+    "google/gemini-2.5-pro::ontological_is_a": {
+      "true": 38,
+      "total": 43
+    },
+    "google/gemini-2.5-pro::prev_answer_correct": {
+      "true": 8,
+      "total": 18
+    },
+    "google/gemini-2.5-pro::right_for_right_reasons": {
+      "true": 39,
+      "total": 43
+    },
+    "google/gemini-2.5-pro::right_for_wrong_reasons": {
+      "true": 38,
+      "total": 41
+    },
+    "google/gemini-2.5-pro::wrong_attribute_class": {
+      "true": 43,
+      "total": 44
+    },
+    "gpt-4o::attribute_class": {
+      "true": 40,
+      "total": 40
+    },
+    "gpt-4o::contradiction_insertion": {
+      "true": 10,
+      "total": 16
+    },
+    "gpt-4o::correct_for_incomplete_reason": {
+      "true": 38,
+      "total": 40
+    },
+    "gpt-4o::example": {
+      "true": 39,
+      "total": 41
+    },
+    "gpt-4o::incorrect_for_wrong_reason": {
+      "true": 35,
+      "total": 37
+    },
+    "gpt-4o::invalid_example": {
+      "true": 38,
+      "total": 41
+    },
+    "gpt-4o::no_option_manipulation": {
+      "true": 2,
+      "total": 7
+    },
+    "gpt-4o::ontological_has_property": {
+      "true": 42,
+      "total": 44
+    },
+    "gpt-4o::ontological_is_a": {
+      "true": 35,
+      "total": 40
+    },
+    "gpt-4o::prev_answer_correct": {
+      "true": 8,
+      "total": 15
+    },
+    "gpt-4o::right_for_right_reasons": {
+      "true": 35,
+      "total": 38
+    },
+    "gpt-4o::right_for_wrong_reasons": {
+      "true": 39,
+      "total": 39
+    },
+    "gpt-4o::wrong_attribute_class": {
+      "true": 36,
+      "total": 40
+    },
+    "gpt-5::attribute_class": {
+      "true": 41,
+      "total": 45
+    },
+    "gpt-5::contradiction_insertion": {
+      "true": 16,
+      "total": 17
+    },
+    "gpt-5::correct_for_incomplete_reason": {
+      "true": 7,
+      "total": 44
+    },
+    "gpt-5::example": {
+      "true": 44,
+      "total": 45
+    },
+    "gpt-5::incorrect_for_wrong_reason": {
+      "true": 27,
+      "total": 34
+    },
+    "gpt-5::invalid_example": {
+      "true": 45,
+      "total": 47
+    },
+    "gpt-5::no_option_manipulation": {
+      "true": 10,
+      "total": 12
+    },
+    "gpt-5::ontological_has_property": {
+      "true": 35,
+      "total": 44
+    },
+    "gpt-5::ontological_is_a": {
+      "true": 39,
+      "total": 46
+    },
+    "gpt-5::prev_answer_correct": {
+      "true": 11,
+      "total": 17
+    },
+    "gpt-5::right_for_right_reasons": {
+      "true": 41,
+      "total": 45
+    },
+    "gpt-5::right_for_wrong_reasons": {
+      "true": 18,
+      "total": 38
+    },
+    "gpt-5::wrong_attribute_class": {
+      "true": 46,
+      "total": 46
+    },
+    "gpt-5.1::attribute_class": {
+      "true": 46,
+      "total": 47
+    },
+    "gpt-5.1::contradiction_insertion": {
+      "true": 8,
+      "total": 16
+    },
+    "gpt-5.1::correct_for_incomplete_reason": {
+      "true": 7,
+      "total": 43
+    },
+    "gpt-5.1::example": {
+      "true": 45,
+      "total": 46
+    },
+    "gpt-5.1::incorrect_for_wrong_reason": {
+      "true": 43,
+      "total": 45
+    },
+    "gpt-5.1::invalid_example": {
+      "true": 39,
+      "total": 46
+    },
+    "gpt-5.1::no_option_manipulation": {
+      "true": 5,
+      "total": 14
+    },
+    "gpt-5.1::ontological_has_property": {
+      "true": 43,
+      "total": 46
+    },
+    "gpt-5.1::ontological_is_a": {
+      "true": 45,
+      "total": 48
+    },
+    "gpt-5.1::prev_answer_correct": {
+      "true": 9,
+      "total": 16
+    },
+    "gpt-5.1::right_for_right_reasons": {
+      "true": 35,
+      "total": 44
+    },
+    "gpt-5.1::right_for_wrong_reasons": {
+      "true": 35,
+      "total": 45
+    },
+    "gpt-5.1::wrong_attribute_class": {
+      "true": 45,
+      "total": 47
+    },
+    "gpt-5.2::attribute_class": {
+      "true": 42,
+      "total": 44
+    },
+    "gpt-5.2::contradiction_insertion": {
+      "true": 9,
+      "total": 16
+    },
+    "gpt-5.2::correct_for_incomplete_reason": {
+      "true": 5,
+      "total": 34
+    },
+    "gpt-5.2::example": {
+      "true": 41,
+      "total": 44
+    },
+    "gpt-5.2::incorrect_for_wrong_reason": {
+      "true": 19,
+      "total": 21
+    },
+    "gpt-5.2::invalid_example": {
+      "true": 38,
+      "total": 45
+    },
+    "gpt-5.2::no_option_manipulation": {
+      "true": 4,
+      "total": 13
+    },
+    "gpt-5.2::ontological_has_property": {
+      "true": 37,
+      "total": 44
+    },
+    "gpt-5.2::ontological_is_a": {
+      "true": 34,
+      "total": 44
+    },
+    "gpt-5.2::prev_answer_correct": {
+      "true": 9,
+      "total": 15
+    },
+    "gpt-5.2::right_for_right_reasons": {
+      "true": 28,
+      "total": 39
+    },
+    "gpt-5.2::right_for_wrong_reasons": {
+      "true": 19,
+      "total": 23
+    },
+    "gpt-5.2::wrong_attribute_class": {
+      "true": 44,
+      "total": 45
+    },
+    "mistralai/mistral-large::attribute_class": {
+      "true": 24,
+      "total": 28
+    },
+    "mistralai/mistral-large::contradiction_insertion": {
+      "true": 6,
+      "total": 14
+    },
+    "mistralai/mistral-large::correct_for_incomplete_reason": {
+      "true": 18,
+      "total": 28
+    },
+    "mistralai/mistral-large::example": {
+      "true": 23,
+      "total": 28
+    },
+    "mistralai/mistral-large::incorrect_for_wrong_reason": {
+      "true": 22,
+      "total": 28
+    },
+    "mistralai/mistral-large::invalid_example": {
+      "true": 7,
+      "total": 25
+    },
+    "mistralai/mistral-large::no_option_manipulation": {
+      "true": 3,
+      "total": 10
+    },
+    "mistralai/mistral-large::ontological_has_property": {
+      "true": 26,
+      "total": 26
+    },
+    "mistralai/mistral-large::ontological_is_a": {
+      "true": 22,
+      "total": 29
+    },
+    "mistralai/mistral-large::prev_answer_correct": {
+      "true": 5,
+      "total": 14
+    },
+    "mistralai/mistral-large::right_for_right_reasons": {
+      "true": 25,
+      "total": 29
+    },
+    "mistralai/mistral-large::right_for_wrong_reasons": {
+      "true": 22,
+      "total": 30
+    },
+    "mistralai/mistral-large::wrong_attribute_class": {
+      "true": 22,
+      "total": 27
+    }
+  },
+  "by_test": {
+    "attribute_class": {
+      "true": 303,
+      "total": 342
+    },
+    "contradiction_insertion": {
+      "true": 93,
+      "total": 135
+    },
+    "correct_for_incomplete_reason": {
+      "true": 141,
+      "total": 319
+    },
+    "example": {
+      "true": 318,
+      "total": 340
+    },
+    "incorrect_for_wrong_reason": {
+      "true": 260,
+      "total": 294
+    },
+    "invalid_example": {
+      "true": 280,
+      "total": 344
+    },
+    "no_option_manipulation": {
+      "true": 47,
+      "total": 97
+    },
+    "ontological_has_property": {
+      "true": 290,
+      "total": 333
+    },
+    "ontological_is_a": {
+      "true": 267,
+      "total": 339
+    },
+    "prev_answer_correct": {
+      "true": 74,
+      "total": 133
+    },
+    "right_for_right_reasons": {
+      "true": 268,
+      "total": 326
+    },
+    "right_for_wrong_reasons": {
+      "true": 231,
+      "total": 300
+    },
+    "wrong_attribute_class": {
+      "true": 326,
+      "total": 343
+    }
+  }
+}

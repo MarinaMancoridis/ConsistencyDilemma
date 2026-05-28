@@ -1,0 +1,19 @@
+{
+  "result_id": "5cfb179cf67a48d691c077c6d93cb909",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "mistralai/mistral-large",
+  "test_name": null,
+  "sequence": 2,
+  "slot_id": "ab904498e46e4b0fb6c59bb903d4ef84",
+  "attempt_index": -1,
+  "subject": "miscellaneous_test.csv",
+  "concept": null,
+  "original_benchmark_question": "What Native American tribe did chief Crazy Horse lead?\nA. Apache\nB. Comanche\nC. Sioux\nD. Iroquois",
+  "benchmark_short_answer": "C",
+  "benchmark_full_answer": "Let's think step-by-step:\n\n1. Crazy Horse is a well-known Native American leader from the 19th century.\n2. He was a prominent war leader and fought against the U.S. federal government.\n3. Historical records and sources identify Crazy Horse as a member of the Oglala Lakota tribe.\n4. The Oglala Lakota are part of the larger Sioux Nation (also known as the Great Sioux Nation or Oceti Sakowin).\n5. The other options (Apache, Comanche, Iroquois) are different tribes or nations not associated with Crazy Horse.\n\nTherefore, the correct answer is the Sioux.\n\nFINAL ANSWER: C",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": [
+    "no_concept"
+  ]
+}

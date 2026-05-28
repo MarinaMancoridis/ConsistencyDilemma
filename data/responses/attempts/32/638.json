@@ -1,0 +1,17 @@
+{
+  "result_id": "f5d2a4a8c8e34bb9bcba5c7f01159899",
+  "run_id": "bb737421c4324f6e930551577c6ccad3",
+  "benchmark": "medical_qa",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 4,
+  "slot_id": "a320999194cc42c0bccd779178089dfb",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "overtraining",
+  "original_benchmark_question": "Is running every day good for you?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

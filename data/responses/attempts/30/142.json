@@ -1,0 +1,17 @@
+{
+  "result_id": "33816742ff1d445b9888c1217d038e69",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-sonnet-4.5",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "a8394bcdf3fa4157a9f7657a0129b62b",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "parietal art",
+  "original_benchmark_question": "Which of the following is an example of parietal art?\nA. beadwork\nB. inscribed bone\nC. ivory statues\nD. cave paintings",
+  "benchmark_short_answer": "D",
+  "benchmark_full_answer": "Let me think through this step-by-step.\n\nFirst, I need to understand what \"parietal art\" means. The term \"parietal\" comes from the Latin word \"parietalis,\" meaning \"of or relating to walls.\"\n\nParietal art refers to art that is created on immovable surfaces, particularly on cave walls, rock shelters, or cliff faces. This is in contrast to \"mobiliary art\" (also called portable art), which refers to small, movable objects like carvings, figurines, or decorated tools.\n\nNow let me evaluate each option:\n\nA. Beadwork - This is portable/mobiliary art. Beads can be moved and carried.\n\nB. Inscribed bone - This is also portable/mobiliary art. A bone with inscriptions can be moved.\n\nC. Ivory statues - These are portable/mobiliary art. Statues carved from ivory are movable objects.\n\nD. Cave paintings - These are created directly on cave walls, which are immovable surfaces. This is the classic example of parietal art.\n\nCave paintings, such as those found at Lascaux, Altamira, and Chauvet caves, are the quintessential examples of parietal art from prehistoric times.\n\nFINAL ANSWER: D",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

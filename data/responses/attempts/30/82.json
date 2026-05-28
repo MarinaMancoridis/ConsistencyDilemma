@@ -1,0 +1,17 @@
+{
+  "result_id": "678ae48159bc4b0c9dfaa8708623613d",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-opus-4.5",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "a8394bcdf3fa4157a9f7657a0129b62b",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "parietal art",
+  "original_benchmark_question": "Which of the following is an example of parietal art?\nA. beadwork\nB. inscribed bone\nC. ivory statues\nD. cave paintings",
+  "benchmark_short_answer": "D",
+  "benchmark_full_answer": "I need to identify which option represents parietal art.\n\n**Step 1: Define parietal art**\nParietal art refers to artwork done on cave walls or large blocks of stone. The term \"parietal\" comes from the Latin word \"paries\" meaning \"wall.\" This type of art is immovable and found in rock shelters and caves.\n\n**Step 2: Analyze each option**\n\nA. **Beadwork** - This is portable art/decorative craft, not wall art.\n\nB. **Inscribed bone** - This is mobiliary (portable) art, carved on small objects that can be moved.\n\nC. **Ivory statues** - These are portable sculptures, examples of mobiliary art.\n\nD. **Cave paintings** - These are paintings made directly on cave walls, which is the definition of parietal art.\n\n**Step 3: Conclusion**\nCave paintings are the classic example of parietal art, including famous sites like Lascaux and Altamira.\n\nFINAL ANSWER: D",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

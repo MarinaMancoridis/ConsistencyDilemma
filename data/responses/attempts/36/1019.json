@@ -1,0 +1,17 @@
+{
+  "result_id": "3a180589b62b471f890bdb6541006dc2",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "gpt-5.1",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "49f6198ad3f943029312f6ffffca2cb1",
+  "attempt_index": -1,
+  "subject": "hyperbaton.json",
+  "concept": "adjective order",
+  "original_benchmark_question": "Which sentence has the correct adjective order:\nOptions:\n(A) enormous new triangular Nigerian lead cat\n(B) enormous Nigerian triangular new lead cat",
+  "benchmark_short_answer": "(A)",
+  "benchmark_full_answer": "FINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

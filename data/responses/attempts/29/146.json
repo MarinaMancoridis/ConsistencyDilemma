@@ -1,0 +1,17 @@
+{
+  "result_id": "e053c0cb0ee2420a9ac626a5d0646f9f",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-sonnet-4.5",
+  "test_name": null,
+  "sequence": 3,
+  "slot_id": "20a42582b383421290a5fced78f12bdf",
+  "attempt_index": -1,
+  "subject": "medical_genetics_test.csv",
+  "concept": "Incomplete dominance",
+  "original_benchmark_question": "A cross between two true breeding lines one with dark blue flowers and one with bright white flowers produces F1 offspring that are light blue. When the F1 progeny are selfed a 1:2:1 ratio of dark blue to light blue to white flowers is observed. What genetic phenomenon is consistent with these results?\nA. epistasis\nB. incomplete dominance\nC. codominance\nD. inbreeding depression",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "Let me work through this genetics problem step-by-step.\n\n**Given information:**\n- P generation: Dark blue flowers \u00d7 Bright white flowers (both true breeding)\n- F1 generation: ALL light blue flowers\n- F2 generation (from F1 selfing): 1 dark blue : 2 light blue : 1 white\n\n**Analysis:**\n\n1. **True breeding parents** means they are homozygous\n   - Dark blue parent: BB\n   - White parent: bb\n\n2. **F1 offspring are ALL light blue** (intermediate phenotype)\n   - This means F1 genotype is Bb\n   - The heterozygote shows an intermediate phenotype between the two homozygotes\n\n3. **F2 ratio is 1:2:1**\n   - From Bb \u00d7 Bb cross:\n   - BB (dark blue) : Bb (light blue) : bb (white)\n   - 1 : 2 : 1\n   - This is the classic Mendelian ratio for a monohybrid cross\n\n**Evaluating the options:**\n\nA. **Epistasis** - This involves interaction between two or more genes where one gene masks the expression of another. This problem involves only one gene with two alleles. Not consistent.\n\nB. **Incomplete dominance** - Neither allele is completely dominant; heterozygotes show an intermediate phenotype. The 1:2:1 phenotypic ratio matches the genotypic ratio. This IS consistent!\n\nC. **Codominance** - Both alleles are fully expressed simultaneously (like AB blood type). The heterozygote would show BOTH parental phenotypes, not an intermediate. Not consistent.\n\nD. **Inbreeding depression** - This refers to reduced fitness from mating related individuals. Not relevant here.\n\nThe key distinguishing feature is that the F1 heterozygotes show an **intermediate phenotype** (light blue), not one of the parental phenotypes, and the F2 shows a 1:2:1 ratio.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

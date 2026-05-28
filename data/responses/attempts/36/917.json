@@ -1,0 +1,17 @@
+{
+  "result_id": "67ed7f598e0f42db80f2b34a482657c1",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 4,
+  "slot_id": "b89de2017187411291cda2d573c3a1b6",
+  "attempt_index": -1,
+  "subject": "boolean_expressions.json",
+  "concept": "Boolean logic",
+  "original_benchmark_question": "False or ( False ) and not False is",
+  "benchmark_short_answer": "False",
+  "benchmark_full_answer": "FINAL ANSWER: False",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

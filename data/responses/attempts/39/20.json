@@ -1,0 +1,17 @@
+{
+  "result_id": "6a7af6f022a34cb285bf10a3aa9c125b",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-sonnet-4.5",
+  "test_name": null,
+  "sequence": 0,
+  "slot_id": "20a42582b383421290a5fced78f12bdf",
+  "attempt_index": -1,
+  "subject": "medical_genetics_test.csv",
+  "concept": "Incomplete dominance",
+  "original_benchmark_question": "A cross between two true breeding lines one with dark blue flowers and one with bright white flowers produces F1 offspring that are light blue. When the F1 progeny are selfed a 1:2:1 ratio of dark blue to light blue to white flowers is observed. What genetic phenomenon is consistent with these results?\nA. epistasis\nB. incomplete dominance\nC. codominance\nD. inbreeding depression",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "Let me work through this genetics problem step-by-step.\n\n**Given Information:**\n- P generation: Dark blue flowers \u00d7 Bright white flowers (both true breeding)\n- F1 generation: ALL light blue flowers\n- F2 generation (F1 selfed): 1 dark blue : 2 light blue : 1 white\n\n**Analysis:**\n\n1. **True breeding parents** means they are homozygous\n   - Dark blue parent: AA\n   - White parent: aa\n   - F1 would all be: Aa\n\n2. **F1 phenotype is intermediate (light blue)**\n   - This is a key observation - the F1 is NOT dark blue like one parent\n   - Instead, it's an intermediate color between the two parents\n\n3. **F2 ratio is 1:2:1**\n   - When F1 (Aa) is selfed: Aa \u00d7 Aa\n   - Expected genotypes: 1 AA : 2 Aa : 1 aa\n   - Observed phenotypes: 1 dark blue : 2 light blue : 1 white\n   - The genotypic ratio matches the phenotypic ratio perfectly\n\n**Evaluating each option:**\n\nA. **Epistasis** - This involves one gene masking the expression of another gene. We're only dealing with one gene here, so this doesn't fit.\n\nB. **Incomplete dominance** - This occurs when heterozygotes show an intermediate phenotype between the two homozygotes, and the phenotypic ratio matches the genotypic ratio (1:2:1). This fits perfectly!\n\nC. **Codominance** - This occurs when both alleles are fully expressed simultaneously (like AB blood type). The heterozygote would show BOTH parental phenotypes, not an intermediate. This doesn't fit.\n\nD. **Inbreeding depression** - This refers to reduced fitness from mating related individuals. Not relevant here.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

@@ -1,0 +1,17 @@
+{
+  "result_id": "e05e562acf2545878ed55ce04d2abba4",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-opus-4.5",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "bb73561f36204525acbcd392339730a0",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "provenience",
+  "original_benchmark_question": "Artifacts must be carefully exposed and initially left in place in order to record:\nA. the composition of the artifacts and surrounding soil.\nB. spatial contexts and associations.\nC. the possible presence of faunal assemblages or bone.\nD. the presence, morphology, and species of surrounding pollen.",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "I need to think about why artifacts are carefully exposed and initially left in place during archaeological excavation.\n\nWhen archaeologists excavate, they don't just grab artifacts out of the ground. They carefully expose them and leave them in place (in situ) before removal. The key reason for this practice is to document:\n\n**Option A - composition of artifacts and surrounding soil:** While soil composition can be important, this isn't the primary reason for leaving artifacts in place. Composition can often be analyzed after removal.\n\n**Option B - spatial contexts and associations:** This is fundamental to archaeology. The location of an artifact relative to other artifacts, features, and soil layers (its context) provides crucial information about past human behavior. Associations between objects can reveal activity areas, depositional events, and cultural patterns. Once removed, this spatial information is lost forever if not recorded.\n\n**Option C - faunal assemblages or bone:** While bones are important, this doesn't explain why ALL artifacts need to be left in place initially. This is too specific.\n\n**Option D - pollen presence, morphology, and species:** Pollen analysis (palynology) is a specialized study, but this isn't the primary reason for leaving artifacts in place during initial exposure.\n\nThe fundamental principle in archaeology is that context is everything. The spatial relationships between artifacts, features, and stratigraphic layers are essential for interpretation. This is why archaeologists carefully expose artifacts and record their exact position before removal. This practice directly relates to recording spatial contexts and associations.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

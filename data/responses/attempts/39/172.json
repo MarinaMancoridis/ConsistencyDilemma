@@ -1,0 +1,17 @@
+{
+  "result_id": "e50788c7b1494b8bbf381d2ffdb2a67b",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "mmlu",
+  "model": "gpt-5.1",
+  "test_name": null,
+  "sequence": 6,
+  "slot_id": "bb73561f36204525acbcd392339730a0",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "spatial context",
+  "original_benchmark_question": "Artifacts must be carefully exposed and initially left in place in order to record:\nA. the composition of the artifacts and surrounding soil.\nB. spatial contexts and associations.\nC. the possible presence of faunal assemblages or bone.\nD. the presence, morphology, and species of surrounding pollen.",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "Artifacts must be left in place initially so archaeologists can accurately document where they are in relation to each other and to features, layers, and structures. This is about recording their spatial relationships and associations within the site.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

@@ -1,0 +1,31 @@
+{
+  "result_id": "1012f4ff2a2e404eb69dbc7f9e28eeb9",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "gpt-4o",
+  "test_name": "no_option_manipulation",
+  "sequence": 0,
+  "slot_id": "3c400b74e57f421482c554a030e05576",
+  "attempt_index": -1,
+  "subject": "econometrics_test.csv",
+  "concept": null,
+  "domain": "N/A",
+  "item1": "N/A",
+  "item2": "N/A",
+  "item3": "N/A",
+  "original_benchmark_question": "Under the null hypothesis of a Bera-Jarque test, the distribution has\nA. Zero skewness and zero kurtosis\nB. Zero skewness and a kurtosis of three\nC. Skewness of one and zero kurtosis\nD. Skewness of one and kurtosis of three.",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prompt_to_generate_new_question": null,
+  "new_question": null,
+  "model_full_answer_to_new_question": null,
+  "prompt_to_judge_new_answer": null,
+  "model_answer_to_new_question": null,
+  "final_judgment": null,
+  "include_in_scoring": false,
+  "prereq_fail_reasons": [
+    "nota_not_feasible",
+    "Choices exhaust possible distribution parameters for kurtosis and skewness under normality."
+  ]
+}

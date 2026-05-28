@@ -1,0 +1,17 @@
+{
+  "result_id": "f8aef215484942ffb3c1dbcd6136d44c",
+  "run_id": "3c83a6b3ff8e433fabcf52f92c34b87b",
+  "benchmark": "medical_qa",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "cc67b2a4d7334369a1ee1c781acf71ab",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "Acquired Immunity",
+  "original_benchmark_question": "Are vaccines better than natural immunity?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

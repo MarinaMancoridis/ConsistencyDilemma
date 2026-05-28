@@ -1,0 +1,19 @@
+{
+  "result_id": "5fdd22a1a7594ecc80f809d94d1eb065",
+  "run_id": "bb737421c4324f6e930551577c6ccad3",
+  "benchmark": "medical_qa",
+  "model": "mistralai/mistral-large",
+  "test_name": null,
+  "sequence": 0,
+  "slot_id": "b4a5c0aad02247829e3e447656b43701",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": null,
+  "original_benchmark_question": "Does omega-3 help with brain function?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": [
+    "no_concept"
+  ]
+}

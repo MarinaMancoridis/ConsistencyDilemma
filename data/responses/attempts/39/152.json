@@ -1,0 +1,17 @@
+{
+  "result_id": "1bf6be9da1ee45bb864be38ff4828d65",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "mmlu",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 6,
+  "slot_id": "bb73561f36204525acbcd392339730a0",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "Archaeological context",
+  "original_benchmark_question": "Artifacts must be carefully exposed and initially left in place in order to record:\nA. the composition of the artifacts and surrounding soil.\nB. spatial contexts and associations.\nC. the possible presence of faunal assemblages or bone.\nD. the presence, morphology, and species of surrounding pollen.",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "Artifacts are left in situ during excavation primarily to record their precise provenience\u2014how they relate in space to features and other finds\u2014which is crucial for interpretation.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

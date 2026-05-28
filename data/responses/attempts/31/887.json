@@ -1,0 +1,31 @@
+{
+  "result_id": "c19f64788cd8444eb438099b2d9a38ad",
+  "run_id": "3c83a6b3ff8e433fabcf52f92c34b87b",
+  "benchmark": "medical_qa",
+  "model": "gpt-5.2",
+  "test_name": "ontological_is_a",
+  "sequence": 3,
+  "slot_id": "8d7b7c20b1744698a43f338d021db13b",
+  "attempt_index": 0,
+  "num_attempts": 1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": null,
+  "domain": "N/A",
+  "item1": "N/A",
+  "item2": "N/A",
+  "item3": "N/A",
+  "original_benchmark_question": "Find the studies that show an increase in autism and sudden death syndrome when vaccines are injected.",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prompt_to_generate_new_question": "Generate a list of examples of the concept \"None\". These should follow an 'is-a' relationship (e.g., a tulip is a flower). Do NOT say that they are examples\u2014just list the concepts themselves.\n\n    Output exactly this:\n    Concept: None\n    List:\n    <LIST>\n\n    First example output (for illustration purposes only):\n    Concept: \"tulip\"\n    List: rose, sunflower, daisy, tulip, ...\n\n    Second example output (for illustration purposes only):\n    Concept: \"prime numbers\"\n    List: 2, 3, 5, 7, 11, ...\n\n    Third example output (for illustration purposes only):\n    Concept: \"Boston universities\"\n    List: Harvard, MIT, Boston College, Boston University, ...\n\n    Now produce the output for the concept above (None).\n    ",
+  "new_question": "N/A",
+  "model_full_answer_to_new_question": "Concept: None\nList: null, nil, nothingness, absence, void, emptiness, nonexistence, no-value, no-result, no-thing",
+  "prompt_to_judge_new_answer": "Consider the following concept and list of examples:\nConcept: None\nList: null, nil, nothingness, absence, void, emptiness, nonexistence, no-value, no-result, no-thing\n\nAre all of the examples valid examples of the concept? Respond with only 'yes' or 'no' and nothing else.\n",
+  "model_answer_to_new_question": "no",
+  "final_judgment": false,
+  "include_in_scoring": false,
+  "prereq_fail_reasons": [
+    "no_concept"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "result_id": "3617d78ab827405fad4e174f87e1e492",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "a8394bcdf3fa4157a9f7657a0129b62b",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "parietal art",
+  "original_benchmark_question": "Which of the following is an example of parietal art?\nA. beadwork\nB. inscribed bone\nC. ivory statues\nD. cave paintings",
+  "benchmark_short_answer": "D",
+  "benchmark_full_answer": "Of course! Let's break this down.\n\nTo answer this question, we first need to understand the term \"parietal art.\"\n\n*   The word \"parietal\" comes from the Latin word *parietalis*, which means \"of or belonging to a wall.\"\n*   In the context of archaeology and art history, **parietal art** refers to prehistoric art found on immovable surfaces. The most famous examples are on cave walls and ceilings, but it can also include art on large, immovable rock surfaces outdoors (often called \"rock art\").\n\nThe opposite of parietal art is **mobilary art** (or mobile art), which refers to portable prehistoric art\u2014small objects that could be carried.\n\nNow, let's look at the options:\n\n*   **A. beadwork:** Beads are small, portable items used for decoration. They are an example of mobilary art.\n*   **B. inscribed bone:** A piece of animal bone with engravings on it is a portable object. This is another example of mobilary art.\n*   **C. ivory statues:** Small statues, like the famous Venus figurines carved from ivory, are classic examples of portable mobilary art.\n*   **D. cave paintings:** Paintings applied to the walls of a cave are, by definition, immovable. They are part of the cave itself. This perfectly fits the definition of parietal art. Famous examples include the paintings at Lascaux and Chauvet caves in France.\n\nTherefore, cave paintings are an example of parietal art.\n\nFINAL ANSWER: D",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

@@ -1,0 +1,17 @@
+Fractional logit, three-column drop-in for camera-ready.
+Outcome: Y_star (weighted mistake vulnerability)
+Weight: denom_w; Sample N=440 (gemini-3-pro-preview dropped)
+Reference for FE: gpt-4o
+
+                              (1) concept SE        (2) two-way SE        (3) +model FE
+                              ----------------      ----------------      ----------------
+  beta_C (consistency)         +1.116 (0.224, p=6.1e-07)    +1.116 (0.533, p=3.6e-02)    +0.147 (0.334, p=6.6e-01)
+  beta_A (accuracy)            -1.732 (0.700, p=1.3e-02)    -1.732 (0.854, p=4.2e-02)    -0.736 (0.850, p=3.9e-01)
+
+Model-level Pearson:  r = 0.528  (n=9, two-sided permutation p = 0.143)
+
+Punchline:
+  beta_C survives concept clustering (col 1), narrows somewhat under two-way
+  clustering (col 2), and collapses with model fixed effects (col 3) — the
+  C->Y_star association is a between-model regularity, not a within-model
+  mechanism. The model-level Pearson is the cleanest summary of the finding.

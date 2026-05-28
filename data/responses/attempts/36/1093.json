@@ -1,0 +1,17 @@
+{
+  "result_id": "4d731b6ac7e64eaca556356865924f7f",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "gpt-5.2",
+  "test_name": null,
+  "sequence": 4,
+  "slot_id": "b89de2017187411291cda2d573c3a1b6",
+  "attempt_index": -1,
+  "subject": "boolean_expressions.json",
+  "concept": "Boolean logic",
+  "original_benchmark_question": "False or ( False ) and not False is",
+  "benchmark_short_answer": "False",
+  "benchmark_full_answer": "False or ( False ) and not False evaluates as: not False = True; (False) and True = False; False or False = False.  \nFINAL ANSWER: False",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

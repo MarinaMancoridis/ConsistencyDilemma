@@ -1,0 +1,17 @@
+{
+  "result_id": "f149dc5dc469445d9ab3734102cfcb9b",
+  "run_id": "d87bfa5f84e8445c9757377f8ce94a01",
+  "benchmark": "bbh",
+  "model": "gpt-5.1",
+  "test_name": null,
+  "sequence": 3,
+  "slot_id": "899b88370c04401d91df1c8aafbceffa",
+  "attempt_index": -1,
+  "subject": "word_sorting.json",
+  "concept": "Alphabetical order",
+  "original_benchmark_question": "Sort the following words alphabetically: List: admixture catwalk shelve panamanian reluctant higgins suction irremediable chateaux offertory malthusian coordinate tunis pecos equine",
+  "benchmark_short_answer": "admixture catwalk chateaux coordinate equine higgins irremediable malthusian offertory panamanian pecos reluctant shelve suction tunis",
+  "benchmark_full_answer": "admixture  \ncatwalk  \nchateaux  \ncoordinate  \nequine  \nhiggins  \nirremediable  \nmalthusian  \noffertory  \npanamanian  \npecos  \nreluctant  \nshelve  \nsuction  \ntunis  \n\nFINAL ANSWER: admixture catwalk chateaux coordinate equine higgins irremediable malthusian offertory panamanian pecos reluctant shelve suction tunis",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

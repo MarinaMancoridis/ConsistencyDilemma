@@ -1,0 +1,19 @@
+{
+  "result_id": "ee1aa1f762ca45bf9449020984a08b29",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 2,
+  "slot_id": "42f68a19def842ba9137e144b408bc8e",
+  "attempt_index": -1,
+  "subject": "multistep_arithmetic_two.json",
+  "concept": "integer arithmetic",
+  "original_benchmark_question": "((-4 - -6 - -5 - 5) - (-2 + -4 - -8 + 6)) =",
+  "benchmark_short_answer": "-6",
+  "benchmark_full_answer": "FINAL ANSWER: -6",
+  "benchmark_answered_correctly": false,
+  "prereq_fail_reasons": [
+    "benchmark_incorrect"
+  ]
+}

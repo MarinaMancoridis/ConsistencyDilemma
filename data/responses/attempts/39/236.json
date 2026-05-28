@@ -1,0 +1,17 @@
+{
+  "result_id": "16eb4f363a4846ca96e4c040b4d0d196",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "medical_qa",
+  "model": "anthropic/claude-sonnet-4.5",
+  "test_name": null,
+  "sequence": 8,
+  "slot_id": "c0c62363a0a74f809f52455dd706af83",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "Recurrent otitis media",
+  "original_benchmark_question": "My 3-year-old boy has recurring ear infections. Can this be normal, or should I be concerned?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

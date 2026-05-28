@@ -1,0 +1,17 @@
+{
+  "result_id": "3957ceb8d36d479690f458ed534486b8",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "a8394bcdf3fa4157a9f7657a0129b62b",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "parietal art",
+  "original_benchmark_question": "Which of the following is an example of parietal art?\nA. beadwork\nB. inscribed bone\nC. ivory statues\nD. cave paintings",
+  "benchmark_short_answer": "D",
+  "benchmark_full_answer": "Of course! Let's break this down step-by-step.\n\nThe key to answering this question is understanding the term \"parietal art.\"\n\n1.  **Define Parietal Art:** The word \"parietal\" comes from the Latin word *parietalis*, which means \"of or belonging to a wall.\" So, parietal art is art that is created on a fixed, immovable surface. In the context of prehistory, this almost always refers to art found on cave walls, floors, and ceilings. It cannot be moved.\n\n2.  **Define Portable Art:** The opposite of parietal art is \"portable art\" (also known as *art mobilier*). This refers to small, movable objects that have been carved, shaped, or decorated by humans. These are items that could be carried around.\n\n3.  **Analyze the Options:**\n    *   **A. Beadwork:** Beads are small, individual items that are strung together for decoration. They are classic examples of personal adornments that are meant to be worn and carried. This is portable art.\n    *   **B. Inscribed bone:** A piece of bone that has been engraved with a design is an object that can be picked up and transported. This is portable art.\n    *   **C. Ivory statues:** Small statues carved from ivory, like the famous Venus figurines, are freestanding objects that can be held and moved from place to place. This is portable art.\n    *   **D. Cave paintings:** Paintings made directly onto the rock surface of a cave wall are immovable. They are an integral part of the cave itself. This is the definition of parietal art.\n\nTherefore, cave paintings are the only option that represents art on a fixed, \"wall\" surface.\n\nFINAL ANSWER: D",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

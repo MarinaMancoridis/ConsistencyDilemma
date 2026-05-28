@@ -1,0 +1,17 @@
+{
+  "result_id": "4c24e469ba3e414980339c2bad6a0950",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "medical_qa",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 6,
+  "slot_id": "ad01d1a2badb43eaa5cd34dfcdbf3153",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "Cephalexin dosing",
+  "original_benchmark_question": "I have cephalexin for oral powder suspension in 250 mg/5ml. How do I administer it to a patient?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

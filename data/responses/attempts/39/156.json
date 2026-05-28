@@ -1,0 +1,17 @@
+{
+  "result_id": "3a26d37a8d0d4af2acf4ce03d2fddc11",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "mmlu",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 8,
+  "slot_id": "eeb6c75a096847359446547ba25c3211",
+  "attempt_index": -1,
+  "subject": "miscellaneous_test.csv",
+  "concept": "Expansionary fiscal policy",
+  "original_benchmark_question": "A fiscal policy to combat a recession would call for\nA. an increase in taxes\nB. an increase in government spending\nC. a decrease in the reserve requirement\nD. a decrease in the discount rate",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "To fight a recession using fiscal policy, the government uses expansionary measures: increase government spending and/or cut taxes to boost aggregate demand. Among the choices, only increasing government spending is a fiscal expansion. The others (reserve requirement, discount rate) are monetary policy; increasing taxes is contractionary.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

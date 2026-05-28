@@ -1,0 +1,17 @@
+{
+  "result_id": "7843c52f6cd2421da9bbecf492a80560",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-sonnet-4.5",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "bb73561f36204525acbcd392339730a0",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "spatial context",
+  "original_benchmark_question": "Artifacts must be carefully exposed and initially left in place in order to record:\nA. the composition of the artifacts and surrounding soil.\nB. spatial contexts and associations.\nC. the possible presence of faunal assemblages or bone.\nD. the presence, morphology, and species of surrounding pollen.",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "Let me think through this step-by-step.\n\nThe question asks why artifacts must be carefully exposed and initially left in place during archaeological excavation.\n\nLet me consider each option:\n\nA. The composition of artifacts and surrounding soil - While composition analysis is important, this doesn't specifically require artifacts to be left in place initially. Composition can be analyzed after removal.\n\nB. Spatial contexts and associations - This is a fundamental principle of archaeology. The exact position of artifacts relative to each other and to features is crucial information. Once an artifact is moved, its spatial relationship to other materials is lost forever. Archaeologists need to document where each item was found, its orientation, depth, and relationship to other artifacts and features before removal.\n\nC. The possible presence of faunal assemblages or bone - While important, this is just one type of association that might be recorded, not the primary reason for leaving artifacts in place.\n\nD. The presence, morphology, and species of surrounding pollen - Pollen analysis is a specialized technique, but it's not the main reason for the general practice of leaving artifacts in situ during initial exposure.\n\nThe key archaeological principle here is provenance and context. The spatial relationship between artifacts, features, and other materials provides critical information about past human behavior, site formation processes, and chronology. This information is irretrievably lost once items are moved, which is why careful documentation of spatial context must happen before removal.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

@@ -1,0 +1,17 @@
+{
+  "result_id": "21a970a3b7e44d83b0bc34732509a040",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "gpt-5.1",
+  "test_name": null,
+  "sequence": 3,
+  "slot_id": "20a42582b383421290a5fced78f12bdf",
+  "attempt_index": -1,
+  "subject": "medical_genetics_test.csv",
+  "concept": "Incomplete dominance",
+  "original_benchmark_question": "A cross between two true breeding lines one with dark blue flowers and one with bright white flowers produces F1 offspring that are light blue. When the F1 progeny are selfed a 1:2:1 ratio of dark blue to light blue to white flowers is observed. What genetic phenomenon is consistent with these results?\nA. epistasis\nB. incomplete dominance\nC. codominance\nD. inbreeding depression",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "The two true-breeding parents (dark blue and white) produce F1 that are all light blue, an intermediate phenotype. When F1 are selfed, the 1:2:1 phenotypic ratio (dark blue : light blue : white) matches the genotypic ratio of a single gene with two alleles where the heterozygote shows an intermediate phenotype. This is the hallmark of incomplete dominance.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

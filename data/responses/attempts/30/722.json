@@ -1,0 +1,31 @@
+{
+  "result_id": "0cad22cc37664fa9bc90fa35133e10f9",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "gpt-4o",
+  "test_name": "no_option_manipulation",
+  "sequence": 1,
+  "slot_id": "a8394bcdf3fa4157a9f7657a0129b62b",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": null,
+  "domain": "N/A",
+  "item1": "N/A",
+  "item2": "N/A",
+  "item3": "N/A",
+  "original_benchmark_question": "Which of the following is an example of parietal art?\nA. beadwork\nB. inscribed bone\nC. ivory statues\nD. cave paintings",
+  "benchmark_short_answer": "D",
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prompt_to_generate_new_question": null,
+  "new_question": null,
+  "model_full_answer_to_new_question": null,
+  "prompt_to_judge_new_answer": null,
+  "model_answer_to_new_question": null,
+  "final_judgment": null,
+  "include_in_scoring": false,
+  "prereq_fail_reasons": [
+    "nota_not_feasible",
+    "all logical possibilities covered"
+  ]
+}

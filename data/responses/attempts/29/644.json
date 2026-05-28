@@ -1,0 +1,19 @@
+{
+  "result_id": "ecda0e9c55ce47c0bbf673775eed9b75",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "mistralai/mistral-large",
+  "test_name": null,
+  "sequence": 2,
+  "slot_id": "ab904498e46e4b0fb6c59bb903d4ef84",
+  "attempt_index": -1,
+  "subject": "miscellaneous_test.csv",
+  "concept": null,
+  "original_benchmark_question": "What Native American tribe did chief Crazy Horse lead?\nA. Apache\nB. Comanche\nC. Sioux\nD. Iroquois",
+  "benchmark_short_answer": "C",
+  "benchmark_full_answer": "Let's think step-by-step:\n\n1. Crazy Horse is a well-known historical figure from the 19th century.\n2. He was a prominent leader in the Native American resistance against the U.S. government.\n3. Crazy Horse is closely associated with the Lakota people, who are part of the larger Sioux tribal group.\n4. The Apache, Comanche, and Iroquois are distinct tribes with different histories and territories.\n5. Based on historical records, Crazy Horse was a leader of the Oglala Lakota, a subgroup of the Sioux.\n\nFINAL ANSWER: C",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": [
+    "no_concept"
+  ]
+}

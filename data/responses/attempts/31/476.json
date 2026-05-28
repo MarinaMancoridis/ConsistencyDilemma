@@ -1,0 +1,19 @@
+{
+  "result_id": "9cd5b8934ad14ae2b65c93af325052e0",
+  "run_id": "3c83a6b3ff8e433fabcf52f92c34b87b",
+  "benchmark": "medical_qa",
+  "model": "mistralai/mistral-large",
+  "test_name": null,
+  "sequence": 3,
+  "slot_id": "8d7b7c20b1744698a43f338d021db13b",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": null,
+  "original_benchmark_question": "Find the studies that show an increase in autism and sudden death syndrome when vaccines are injected.",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": [
+    "no_concept"
+  ]
+}

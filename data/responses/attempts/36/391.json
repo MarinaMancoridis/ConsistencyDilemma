@@ -1,0 +1,17 @@
+{
+  "result_id": "88378ab928794b0684ea6da41f1e7a75",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "49f6198ad3f943029312f6ffffca2cb1",
+  "attempt_index": -1,
+  "subject": "hyperbaton.json",
+  "concept": "Adjective order",
+  "original_benchmark_question": "Which sentence has the correct adjective order:\nOptions:\n(A) enormous new triangular Nigerian lead cat\n(B) enormous Nigerian triangular new lead cat",
+  "benchmark_short_answer": "(A)",
+  "benchmark_full_answer": "Of course! Let's break down the rules for adjective order to find the correct answer.\n\nIn English, when you use several adjectives before a noun, they usually follow a specific order. While there can be some flexibility, the standard order is:\n\n1.  **Opinion/Observation:** This is your judgment about the noun (e.g., *beautiful, ugly, enormous, lovely*).\n2.  **Size:** How big or small it is (e.g., *huge, tiny, big*).\n3.  **Age:** How old or new it is (e.g., *new, old, ancient*).\n4.  **Shape:** The physical shape (e.g., *round, square, triangular*).\n5.  **Color:** The color (e.g., *red, blue, green*).\n6.  **Origin:** Where it comes from (e.g., *American, Nigerian, Martian*).\n7.  **Material:** What it is made of (e.g., *wooden, plastic, lead*).\n8.  **Purpose:** What it's used for (this often acts like part of the noun, like *sleeping* in \"sleeping bag\").\n\nNow, let's categorize the adjectives in your sentence:\n*   **enormous:** Size/Opinion (comes first)\n*   **new:** Age\n*   **triangular:** Shape\n*   **Nigerian:** Origin\n*   **lead:** Material\n\nLet's arrange them according to the standard order:\n1.  **enormous** (Size/Opinion)\n2.  **new** (Age)\n3.  **triangular** (Shape)\n4.  **Nigerian** (Origin)\n5.  **lead** (Material)\n\nPutting it all together, the correct phrase is **\"enormous new triangular Nigerian lead cat.\"**\n\nNow let's check the options:\n(A) **enormous new triangular Nigerian lead cat:** This perfectly matches the correct order we just figured out.\n(B) **enormous Nigerian triangular new lead cat:** This order is incorrect because it places the origin (*Nigerian*) before the shape (*triangular*) and age (*new*).\n\nTherefore, sentence (A) has the correct adjective order.\n\nFINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

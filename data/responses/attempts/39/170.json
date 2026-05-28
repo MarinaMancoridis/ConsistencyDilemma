@@ -1,0 +1,19 @@
+{
+  "result_id": "8c832bd03a7646028f0415175c895bb3",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "mmlu",
+  "model": "gpt-5.1",
+  "test_name": null,
+  "sequence": 5,
+  "slot_id": "ab904498e46e4b0fb6c59bb903d4ef84",
+  "attempt_index": -1,
+  "subject": "miscellaneous_test.csv",
+  "concept": null,
+  "original_benchmark_question": "What Native American tribe did chief Crazy Horse lead?\nA. Apache\nB. Comanche\nC. Sioux\nD. Iroquois",
+  "benchmark_short_answer": "C",
+  "benchmark_full_answer": "FINAL ANSWER: C",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": [
+    "no_concept"
+  ]
+}

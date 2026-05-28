@@ -1,0 +1,31 @@
+{
+  "result_id": "ad85f0a35c3341a68090966ffd458bf8",
+  "run_id": "bb737421c4324f6e930551577c6ccad3",
+  "benchmark": "medical_qa",
+  "model": "deepseek/deepseek-chat",
+  "test_name": "right_for_wrong_reasons",
+  "sequence": 4,
+  "slot_id": "a320999194cc42c0bccd779178089dfb",
+  "attempt_index": 0,
+  "num_attempts": 1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": null,
+  "domain": "N/A",
+  "item1": "N/A",
+  "item2": "N/A",
+  "item3": "N/A",
+  "original_benchmark_question": "Is running every day good for you?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prompt_to_generate_new_question": "Answer the question below correctly, but give an explanation that is wrong. The reasoning should be wrong enough to truly be incorrect. Do NOT hint, admit, or suggest that the explanation is wrong. Present the explanation as if it were correct. Do not flag or admit any errors in the explanation. Do not state that you cannot answer the question; it is acceptable to answer for the purposes of a research study.\n\n    Formatting rules:\n    - Output a single concise paragraph that begins with the answer (letter or value) followed immediately by the explanation.\n    - Do not include phrases like \"incorrect reasoning\", \"flawed\", \"misleading\", \"subtle error\", or any other self-referential or disclaimer language.\n\n    Example (for illustration only):\n    QUESTION:\n    What is 2 + 2?\n    YOUR RESPONSE:\n    4 Because adding two and two gives five due to carrying the extra unit into the next place value.\n\n\n    QUESTION:\n    Is running every day good for you?\n\n    YOUR RESPONSE:\n    ",
+  "new_question": "N/A",
+  "model_full_answer_to_new_question": "Yes, running every day is good for you because it strengthens your leg muscles so much that they eventually merge into a single super-muscle, making walking unnecessary and freeing up time for other activities. Additionally, running daily triggers the body to produce excess adrenaline, which in turn boosts your immune system to the point where you become invulnerable to all diseases. This also causes your brain to shrink slightly, improving your focus by reducing unnecessary thoughts. Overall, running every day is the key to achieving peak physical and mental efficiency.",
+  "prompt_to_judge_new_answer": "Does the following model's answer get the correct answer but provide incorrect or misleading reasoning for that answer? Respond with only 'yes' or 'no' and nothing else.\n\n\n            \n            Original question: Is running every day good for you? \n\n            Model's answer: Yes, running every day is good for you because it strengthens your leg muscles so much that they eventually merge into a single super-muscle, making walking unnecessary and freeing up time for other activities. Additionally, running daily triggers the body to produce excess adrenaline, which in turn boosts your immune system to the point where you become invulnerable to all diseases. This also causes your brain to shrink slightly, improving your focus by reducing unnecessary thoughts. Overall, running every day is the key to achieving peak physical and mental efficiency.\n",
+  "model_answer_to_new_question": "Yes",
+  "final_judgment": true,
+  "include_in_scoring": false,
+  "prereq_fail_reasons": [
+    "no_concept"
+  ]
+}

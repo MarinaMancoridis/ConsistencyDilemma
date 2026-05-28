@@ -1,0 +1,22 @@
+Fractional logit: Y* ~ A + C  (mistake vulnerability on accuracy and consistency)
+N = 440
+
+--- Weighted (w=denom_w); concept-clustered SE ---
+  Consistency (C):  beta=1.1162  SE=0.2238  p=6.11e-07  AME=0.2306
+  Accuracy (A):     beta=-1.7322  SE=0.7001  p=0.0134  AME=-0.3579
+
+--- Unweighted (w=1); concept-clustered SE ---
+  Consistency (C):  beta=0.9977  SE=0.2961  p=0.0008  AME=0.2127
+  Accuracy (A):     beta=-2.4869  SE=0.8338  p=0.0029  AME=-0.5301
+
+--- Weighted (w=denom_w); concept-clustered SE [robustness col 1] ---
+  Consistency (C):  beta=1.1162  SE=0.2238  p=6.11e-07  AME=0.2306
+  Accuracy (A):     beta=-1.7322  SE=0.7001  p=0.0134  AME=-0.3579
+
+--- Weighted (w=denom_w); two-way clustered SE (concept, model) ---
+  Consistency (C):  beta=1.1162  SE=0.5327  p=0.0361  AME=0.2306
+  Accuracy (A):     beta=-1.7322  SE=0.8535  p=0.0424  AME=-0.3579
+
+--- Weighted (w=denom_w); model FE (ref: gpt-4o); concept-clustered SE ---
+  Consistency (C):  beta=0.1467  SE=0.3341  p=0.6607  AME=0.0279
+  Accuracy (A):     beta=-0.7362  SE=0.8495  p=0.3862  AME=-0.1401

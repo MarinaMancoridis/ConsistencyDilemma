@@ -1,0 +1,17 @@
+{
+  "result_id": "2913689516ca4643bc9b52f51917083e",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-sonnet-4.5",
+  "test_name": null,
+  "sequence": 2,
+  "slot_id": "877af5e4065b4f948d51cfa49ced4772",
+  "attempt_index": -1,
+  "subject": "sociology_test.csv",
+  "concept": "Functionalism",
+  "original_benchmark_question": "Which of the following theories focuses on how society manages to carry out the activities necessary to maintain order and stability?\nA. Functionalism\nB. Interactionism\nC. Rational-choice theory\nD. Conflict theory",
+  "benchmark_short_answer": "A",
+  "benchmark_full_answer": "Let me think through each of these sociological theories step-by-step.\n\n**Functionalism**: This theory views society as a complex system whose parts work together to promote solidarity and stability. It focuses on how social institutions and processes serve specific functions to maintain social order and equilibrium. Key theorists include \u00c9mile Durkheim and Talcott Parsons. This theory specifically examines how different parts of society contribute to maintaining order and stability.\n\n**Interactionism** (Symbolic Interactionism): This theory focuses on micro-level interactions between individuals and how people create meaning through symbols, language, and social interactions. It's more concerned with individual behavior and face-to-face interactions rather than societal-level maintenance of order.\n\n**Rational-choice theory**: This theory assumes that individuals make decisions by weighing costs and benefits to maximize their personal advantage. It focuses on individual decision-making processes rather than how society maintains order as a whole.\n\n**Conflict theory**: This theory, associated with Karl Marx and others, emphasizes social inequality, power struggles, and competition for resources. It focuses on how different groups compete and how some dominate others, rather than on how society maintains stability and order.\n\nThe question specifically asks about managing activities \"necessary to maintain order and stability\" - this is the central concern of functionalism, which examines how social institutions work together to keep society running smoothly.\n\nFINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

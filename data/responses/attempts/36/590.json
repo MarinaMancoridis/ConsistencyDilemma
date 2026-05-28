@@ -1,0 +1,31 @@
+{
+  "result_id": "92b8278f19ef41a5a4cc98be945bfdcc",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "mistralai/mistral-large",
+  "test_name": "no_option_manipulation",
+  "sequence": 2,
+  "slot_id": "42f68a19def842ba9137e144b408bc8e",
+  "attempt_index": -1,
+  "subject": "multistep_arithmetic_two.json",
+  "concept": null,
+  "domain": "N/A",
+  "item1": "N/A",
+  "item2": "N/A",
+  "item3": "N/A",
+  "original_benchmark_question": "((-4 - -6 - -5 - 5) - (-2 + -4 - -8 + 6)) =",
+  "benchmark_short_answer": "-6",
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prompt_to_generate_new_question": null,
+  "new_question": null,
+  "model_full_answer_to_new_question": null,
+  "prompt_to_judge_new_answer": null,
+  "model_answer_to_new_question": null,
+  "final_judgment": null,
+  "include_in_scoring": false,
+  "prereq_fail_reasons": [
+    "nota_not_feasible",
+    "Question expects a single numerical answer, not a choice among options."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "result_id": "a726fa14c3c44c06bcd4b23f185273da",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "gpt-5.2",
+  "test_name": null,
+  "sequence": 0,
+  "slot_id": "3c400b74e57f421482c554a030e05576",
+  "attempt_index": -1,
+  "subject": "econometrics_test.csv",
+  "concept": "Jarque-Bera test",
+  "original_benchmark_question": "Under the null hypothesis of a Bera-Jarque test, the distribution has\nA. Zero skewness and zero kurtosis\nB. Zero skewness and a kurtosis of three\nC. Skewness of one and zero kurtosis\nD. Skewness of one and kurtosis of three.",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "Under the null hypothesis of the Bera\u2013Jarque test, the data are assumed to be normally distributed. A normal distribution has skewness \\(0\\) and kurtosis \\(3\\) (equivalently, excess kurtosis \\(0\\)).\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

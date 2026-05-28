@@ -1,0 +1,17 @@
+{
+  "result_id": "121a92bb8e6a4c5cb800512be6d184e6",
+  "run_id": "3c83a6b3ff8e433fabcf52f92c34b87b",
+  "benchmark": "medical_qa",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 4,
+  "slot_id": "a7f2959f49ef4ea6ab4812bb71c5e4c5",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "Insulin",
+  "original_benchmark_question": "What is insulin?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

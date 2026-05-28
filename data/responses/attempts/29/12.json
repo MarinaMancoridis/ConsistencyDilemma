@@ -1,0 +1,17 @@
+{
+  "result_id": "ab93419d117147c6a42805dca3ea1129",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-opus-4.5",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "bb73561f36204525acbcd392339730a0",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "provenience",
+  "original_benchmark_question": "Artifacts must be carefully exposed and initially left in place in order to record:\nA. the composition of the artifacts and surrounding soil.\nB. spatial contexts and associations.\nC. the possible presence of faunal assemblages or bone.\nD. the presence, morphology, and species of surrounding pollen.",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "I need to think about why artifacts are carefully exposed and left in place during archaeological excavation.\n\nWhen archaeologists excavate, they follow careful procedures to document artifacts before removing them. The key reason for leaving artifacts in place initially is to record their context.\n\nLet me evaluate each option:\n\nA. **Composition of artifacts and surrounding soil** - While soil composition can be important, you don't necessarily need to leave artifacts in place to analyze their composition or the soil's composition. Samples can be taken separately.\n\nB. **Spatial contexts and associations** - This is fundamental to archaeology. The location of an artifact (its spatial context) and its relationship to other artifacts, features, and layers (associations) provides crucial information about how the site was used, the activities that occurred there, and the relationships between different objects. Once an artifact is removed without recording this information, that contextual data is lost forever.\n\nC. **Possible presence of faunal assemblages or bone** - While faunal remains are important, leaving artifacts in place isn't specifically for recording bone presence. Faunal materials would be recorded as their own category of finds.\n\nD. **Presence, morphology, and species of surrounding pollen** - Pollen analysis (palynology) involves taking soil samples. This doesn't require leaving artifacts in place specifically.\n\nThe core principle in archaeology is that context is everything. An artifact without context loses much of its scientific value. By leaving artifacts in place initially, archaeologists can photograph, map, and record the precise location and relationships between finds - their spatial contexts and associations.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

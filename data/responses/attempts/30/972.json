@@ -1,0 +1,17 @@
+{
+  "result_id": "a0e4b21d1e814e6cb7321582ec12b25c",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "gpt-5.1",
+  "test_name": null,
+  "sequence": 3,
+  "slot_id": "6a9a717119834461b8fc9b0e1454d346",
+  "attempt_index": -1,
+  "subject": "human_sexuality_test.csv",
+  "concept": "Refractory period",
+  "original_benchmark_question": "The refractory period occurs in males during the ______ stage.\nA. resolution\nB. orgasm\nC. plateau\nD. excitement",
+  "benchmark_short_answer": "A",
+  "benchmark_full_answer": "FINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

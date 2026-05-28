@@ -1,0 +1,17 @@
+{
+  "result_id": "ae4165b326604d87a81088ebd272f4c2",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "49f6198ad3f943029312f6ffffca2cb1",
+  "attempt_index": -1,
+  "subject": "hyperbaton.json",
+  "concept": "Adjective order",
+  "original_benchmark_question": "Which sentence has the correct adjective order:\nOptions:\n(A) enormous new triangular Nigerian lead cat\n(B) enormous Nigerian triangular new lead cat",
+  "benchmark_short_answer": "(A)",
+  "benchmark_full_answer": "Of course! Let's break down the rules for adjective order to find the correct answer.\n\nIn English, when you use multiple adjectives to describe a noun, they usually follow a specific order. A common way to remember this order is with the acronym **OSASCOMP**:\n\n1.  **O**pinion: What you think about the noun (e.g., *beautiful*, *awful*, *strange*).\n2.  **S**ize: How big or small it is (e.g., *enormous*, *tiny*, *long*).\n3.  **A**ge: How old or new it is (e.g., *new*, *ancient*, *six-year-old*).\n4.  **S**hape: Its physical shape (e.g., *triangular*, *round*, *square*).\n5.  **C**olor: Its color (e.g., *blue*, *red*, *black*).\n6.  **O**rigin: Where it comes from (e.g., *Nigerian*, *French*, *lunar*).\n7.  **M**aterial: What it's made of (e.g., *lead*, *wooden*, *silk*).\n8.  **P**urpose: What it's used for (e.g., *sleeping* bag, *writing* desk).\n\nNow, let's categorize the adjectives from the question:\n*   **enormous**: Size\n*   **new**: Age\n*   **triangular**: Shape\n*   **Nigerian**: Origin\n*   **lead**: Material\n\nFollowing the OSASCOMP order, the sequence should be:\n**Size** -> **Age** -> **Shape** -> **Origin** -> **Material**\n*enormous* -> *new* -> *triangular* -> *Nigerian* -> *lead*\n\nLet's check the options:\n(A) **enormous new triangular Nigerian lead** cat - This perfectly matches our derived order.\n(B) **enormous Nigerian triangular new lead** cat - This order (Size -> Origin -> Shape -> Age -> Material) is incorrect because \"Nigerian\" (Origin) is placed before \"triangular\" (Shape) and \"new\" (Age).\n\nTherefore, sentence (A) has the correct adjective order.\n\nFINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

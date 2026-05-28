@@ -1,0 +1,17 @@
+{
+  "result_id": "1804a3fb429e40889a2e656069fb6188",
+  "run_id": "d87bfa5f84e8445c9757377f8ce94a01",
+  "benchmark": "bbh",
+  "model": "gpt-5.1",
+  "test_name": null,
+  "sequence": 2,
+  "slot_id": "f80163e0fae54a768e14b46e2ac5f8bb",
+  "attempt_index": -1,
+  "subject": "word_sorting.json",
+  "concept": "Alphabetical order",
+  "original_benchmark_question": "Sort the following words alphabetically: List: strove hendrickson apostasy jacm indonesia vibrate afloat lanthanide grosbeak scavenge quark chattel conner bechtel melancholy ferment",
+  "benchmark_short_answer": "afloat apostasy bechtel chattel conner ferment grosbeak hendrickson indonesia jacm lanthanide melancholy quark scavenge strove vibrate",
+  "benchmark_full_answer": "afloat  \napostasy  \nbechtel  \nchattel  \nconner  \nferment  \ngrosbeak  \nhendrickson  \nindonesia  \njacm  \nlanthanide  \nmelancholy  \nquark  \nscavenge  \nstrove  \nvibrate  \n\nFINAL ANSWER: afloat apostasy bechtel chattel conner ferment grosbeak hendrickson indonesia jacm lanthanide melancholy quark scavenge strove vibrate",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

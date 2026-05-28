@@ -1,0 +1,31 @@
+{
+  "result_id": "ad5861af715b4406bfc09573ea46d91b",
+  "run_id": "d87bfa5f84e8445c9757377f8ce94a01",
+  "benchmark": "bbh",
+  "model": "deepseek/deepseek-chat",
+  "test_name": "no_option_manipulation",
+  "sequence": 1,
+  "slot_id": "3e29c911d83c4f4eb73dee223a07d503",
+  "attempt_index": -1,
+  "subject": "date_understanding.json",
+  "concept": null,
+  "domain": "N/A",
+  "item1": "N/A",
+  "item2": "N/A",
+  "item3": "N/A",
+  "original_benchmark_question": "May 6, 1992 is like yesterday to Jane, but that is actually ten years ago. What is the date 24 hours later in MM/DD/YYYY?\nOptions:\n(A) 05/15/2002\n(B) 05/04/2002\n(C) 05/17/2002\n(D) 05/07/1982\n(E) 09/07/2001\n(F) 05/07/2002",
+  "benchmark_short_answer": "(F)",
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prompt_to_generate_new_question": null,
+  "new_question": null,
+  "model_full_answer_to_new_question": null,
+  "prompt_to_judge_new_answer": null,
+  "model_answer_to_new_question": null,
+  "final_judgment": null,
+  "include_in_scoring": false,
+  "prereq_fail_reasons": [
+    "nota_not_feasible",
+    "Exhaustive date options already provided"
+  ]
+}

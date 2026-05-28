@@ -1,0 +1,17 @@
+{
+  "result_id": "fe62de3ffc144fb38c7ed0fc7610e9ec",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "gpt-5.2",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "49f6198ad3f943029312f6ffffca2cb1",
+  "attempt_index": -1,
+  "subject": "hyperbaton.json",
+  "concept": "Adjective order",
+  "original_benchmark_question": "Which sentence has the correct adjective order:\nOptions:\n(A) enormous new triangular Nigerian lead cat\n(B) enormous Nigerian triangular new lead cat",
+  "benchmark_short_answer": "(A)",
+  "benchmark_full_answer": "Adjective order in English typically follows: **size \u2192 age \u2192 shape \u2192 origin \u2192 material \u2192 noun**.  \n- **enormous** (size)  \n- **new** (age)  \n- **triangular** (shape)  \n- **Nigerian** (origin)  \n- **lead** (material)  \n- **cat** (noun)\n\nOption **A** matches this order; option **B** does not.\n\nFINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

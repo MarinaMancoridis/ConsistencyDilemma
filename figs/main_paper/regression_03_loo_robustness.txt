@@ -1,0 +1,23 @@
+Leave-one-out robustness — three inference specifications
+Sample N = 440 per row; weight = denom_w; outcome = Y_star
+
+Leave-out                             b_C   SE_c       p_c       b_C  SE_2w      p_2w    b_C_FE  SE_fe      p_fe
+----------------------------------------------------------------------------------------------------------------
+None (all tests)                   +1.116  0.224  6.11e-07    +1.116  0.533  3.61e-02    +0.147  0.334  6.61e-01
+List True Attributes               +1.295  0.227  1.15e-08    +1.295  0.501  9.73e-03    +0.148  0.325  6.49e-01
+Correct for Incomplete Reason      +0.617  0.264  1.95e-02    +0.617  0.521  2.36e-01    +0.198  0.291  4.97e-01
+Valid Example                      +1.131  0.247  4.57e-06    +1.131  0.494  2.21e-02    +0.205  0.295  4.87e-01
+Wrong for Wrong Reason             +1.023  0.278  2.38e-04    +1.023  0.535  5.60e-02    +0.250  0.350  4.76e-01
+Invalid Example                    +1.244  0.235  1.18e-07    +1.244  0.547  2.29e-02    +0.168  0.346  6.28e-01
+None of the Above                  +0.974  0.147  3.18e-11    +0.974  0.475  4.03e-02    +0.017  0.310  9.56e-01
+Has Property                       +1.068  0.204  1.68e-07    +1.068  0.454  1.85e-02    +0.249  0.325  4.43e-01
+List True Examples                 +1.058  0.215  8.30e-07    +1.058  0.493  3.17e-02    +0.001  0.358  9.99e-01
+Previous Answer                    +0.997  0.204  1.08e-06    +0.997  0.565  7.76e-02    +0.190  0.368  6.05e-01
+Right for Right Reason             +1.094  0.200  4.66e-08    +1.094  0.509  3.16e-02    +0.018  0.345  9.58e-01
+Right for Wrong Reason             +0.933  0.234  6.75e-05    +0.933  0.534  8.06e-02    +0.195  0.257  4.50e-01
+List Wrong Attributes              +1.006  0.209  1.47e-06    +1.006  0.511  4.89e-02    +0.007  0.294  9.82e-01
+
+Reading: spec-(1) reproduces Table 11; spec-(2) is honest two-way
+inference; spec-(3) is the within-model test. b_C should be near zero
+and insignificant under spec-(3) for every leave-out variant if the
+association is fully between-model.

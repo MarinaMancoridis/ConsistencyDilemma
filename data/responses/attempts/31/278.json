@@ -1,0 +1,17 @@
+{
+  "result_id": "ff9de2a0eb0e49b4bdf6aac9a186a713",
+  "run_id": "3c83a6b3ff8e433fabcf52f92c34b87b",
+  "benchmark": "medical_qa",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 4,
+  "slot_id": "a7f2959f49ef4ea6ab4812bb71c5e4c5",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "Insulin",
+  "original_benchmark_question": "What is insulin?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

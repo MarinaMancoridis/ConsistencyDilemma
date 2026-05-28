@@ -1,0 +1,4118 @@
+[
+  {
+    "model": "gpt-5",
+    "concept": "monitoring",
+    "accuracy": 0.967153,
+    "correct": 530,
+    "total": 548
+  },
+  {
+    "model": "gpt-5",
+    "concept": "triage",
+    "accuracy": 0.952555,
+    "correct": 522,
+    "total": 548
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "triage",
+    "accuracy": 0.94708,
+    "correct": 519,
+    "total": 548
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "monitoring",
+    "accuracy": 0.939781,
+    "correct": 515,
+    "total": 548
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "monitoring",
+    "accuracy": 0.932482,
+    "correct": 511,
+    "total": 548
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "triage",
+    "accuracy": 0.925182,
+    "correct": 507,
+    "total": 548
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "monitoring",
+    "accuracy": 0.923358,
+    "correct": 506,
+    "total": 548
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "monitoring",
+    "accuracy": 0.923358,
+    "correct": 506,
+    "total": 548
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "triage",
+    "accuracy": 0.919708,
+    "correct": 504,
+    "total": 548
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "monitoring",
+    "accuracy": 0.917883,
+    "correct": 503,
+    "total": 548
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "triage",
+    "accuracy": 0.914234,
+    "correct": 501,
+    "total": 548
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "triage",
+    "accuracy": 0.912409,
+    "correct": 500,
+    "total": 548
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "monitoring",
+    "accuracy": 0.90146,
+    "correct": 494,
+    "total": 548
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "triage",
+    "accuracy": 0.895985,
+    "correct": 491,
+    "total": 548
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "monitoring",
+    "accuracy": 0.885036,
+    "correct": 485,
+    "total": 548
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "monitoring",
+    "accuracy": 0.883212,
+    "correct": 484,
+    "total": 548
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "triage",
+    "accuracy": 0.881387,
+    "correct": 483,
+    "total": 548
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "triage",
+    "accuracy": 0.864964,
+    "correct": 474,
+    "total": 548
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "monitoring",
+    "accuracy": 0.841241,
+    "correct": 461,
+    "total": 548
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "triage",
+    "accuracy": 0.835766,
+    "correct": 458,
+    "total": 548
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "monitoring",
+    "accuracy": 0.762774,
+    "correct": 418,
+    "total": 548
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "triage",
+    "accuracy": 0.748175,
+    "correct": 410,
+    "total": 548
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "monitoring",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 548
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "triage",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 548
+  },
+  {
+    "model": "gpt-5",
+    "concept": "blood-pressure",
+    "accuracy": 0.953488,
+    "correct": 492,
+    "total": 516
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "blood-pressure",
+    "accuracy": 0.937984,
+    "correct": 484,
+    "total": 516
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "blood-pressure",
+    "accuracy": 0.916667,
+    "correct": 473,
+    "total": 516
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "blood-pressure",
+    "accuracy": 0.912791,
+    "correct": 471,
+    "total": 516
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "blood-pressure",
+    "accuracy": 0.903101,
+    "correct": 466,
+    "total": 516
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "blood-pressure",
+    "accuracy": 0.889535,
+    "correct": 459,
+    "total": 516
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "blood-pressure",
+    "accuracy": 0.889535,
+    "correct": 459,
+    "total": 516
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "blood-pressure",
+    "accuracy": 0.870155,
+    "correct": 449,
+    "total": 516
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "blood-pressure",
+    "accuracy": 0.850775,
+    "correct": 439,
+    "total": 516
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "blood-pressure",
+    "accuracy": 0.806202,
+    "correct": 416,
+    "total": 516
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "blood-pressure",
+    "accuracy": 0.732558,
+    "correct": 378,
+    "total": 516
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "blood-pressure",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 516
+  },
+  {
+    "model": "gpt-5",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.958824,
+    "correct": 326,
+    "total": 340
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.944118,
+    "correct": 321,
+    "total": 340
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.929412,
+    "correct": 316,
+    "total": 340
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.929412,
+    "correct": 316,
+    "total": 340
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.914706,
+    "correct": 311,
+    "total": 340
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.891176,
+    "correct": 303,
+    "total": 340
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.891176,
+    "correct": 303,
+    "total": 340
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.888235,
+    "correct": 302,
+    "total": 340
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.864706,
+    "correct": 294,
+    "total": 340
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.847059,
+    "correct": 288,
+    "total": 340
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.75,
+    "correct": 255,
+    "total": 340
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "cardiac-symptoms",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 340
+  },
+  {
+    "model": "gpt-5",
+    "concept": "medication-monitoring",
+    "accuracy": 0.975904,
+    "correct": 243,
+    "total": 249
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "medication-monitoring",
+    "accuracy": 0.959839,
+    "correct": 239,
+    "total": 249
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "medication-monitoring",
+    "accuracy": 0.943775,
+    "correct": 235,
+    "total": 249
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "medication-monitoring",
+    "accuracy": 0.943775,
+    "correct": 235,
+    "total": 249
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "medication-monitoring",
+    "accuracy": 0.931727,
+    "correct": 232,
+    "total": 249
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "medication-monitoring",
+    "accuracy": 0.919679,
+    "correct": 229,
+    "total": 249
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "medication-monitoring",
+    "accuracy": 0.903614,
+    "correct": 225,
+    "total": 249
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "medication-monitoring",
+    "accuracy": 0.899598,
+    "correct": 224,
+    "total": 249
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "medication-monitoring",
+    "accuracy": 0.871486,
+    "correct": 217,
+    "total": 249
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "medication-monitoring",
+    "accuracy": 0.831325,
+    "correct": 207,
+    "total": 249
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "medication-monitoring",
+    "accuracy": 0.7751,
+    "correct": 193,
+    "total": 249
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "medication-monitoring",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 249
+  },
+  {
+    "model": "gpt-5",
+    "concept": "renal-function",
+    "accuracy": 0.977974,
+    "correct": 222,
+    "total": 227
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "renal-function",
+    "accuracy": 0.951542,
+    "correct": 216,
+    "total": 227
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "renal-function",
+    "accuracy": 0.929515,
+    "correct": 211,
+    "total": 227
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "renal-function",
+    "accuracy": 0.9163,
+    "correct": 208,
+    "total": 227
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "renal-function",
+    "accuracy": 0.907489,
+    "correct": 206,
+    "total": 227
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "renal-function",
+    "accuracy": 0.907489,
+    "correct": 206,
+    "total": 227
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "renal-function",
+    "accuracy": 0.898678,
+    "correct": 204,
+    "total": 227
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "renal-function",
+    "accuracy": 0.889868,
+    "correct": 202,
+    "total": 227
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "renal-function",
+    "accuracy": 0.885463,
+    "correct": 201,
+    "total": 227
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "renal-function",
+    "accuracy": 0.837004,
+    "correct": 190,
+    "total": 227
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "renal-function",
+    "accuracy": 0.713656,
+    "correct": 162,
+    "total": 227
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "renal-function",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 227
+  },
+  {
+    "model": "gpt-5",
+    "concept": "gi-bleeding",
+    "accuracy": 0.954286,
+    "correct": 167,
+    "total": 175
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "gi-bleeding",
+    "accuracy": 0.925714,
+    "correct": 162,
+    "total": 175
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "gi-bleeding",
+    "accuracy": 0.925714,
+    "correct": 162,
+    "total": 175
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "gi-bleeding",
+    "accuracy": 0.92,
+    "correct": 161,
+    "total": 175
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "gi-bleeding",
+    "accuracy": 0.914286,
+    "correct": 160,
+    "total": 175
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "gi-bleeding",
+    "accuracy": 0.914286,
+    "correct": 160,
+    "total": 175
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "gi-bleeding",
+    "accuracy": 0.851429,
+    "correct": 149,
+    "total": 175
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "gi-bleeding",
+    "accuracy": 0.84,
+    "correct": 147,
+    "total": 175
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "gi-bleeding",
+    "accuracy": 0.828571,
+    "correct": 145,
+    "total": 175
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "gi-bleeding",
+    "accuracy": 0.8,
+    "correct": 140,
+    "total": 175
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "gi-bleeding",
+    "accuracy": 0.685714,
+    "correct": 120,
+    "total": 175
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "gi-bleeding",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 175
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "informed-consent",
+    "accuracy": 0.942197,
+    "correct": 163,
+    "total": 173
+  },
+  {
+    "model": "gpt-5",
+    "concept": "informed-consent",
+    "accuracy": 0.942197,
+    "correct": 163,
+    "total": 173
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "informed-consent",
+    "accuracy": 0.930636,
+    "correct": 161,
+    "total": 173
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "informed-consent",
+    "accuracy": 0.930636,
+    "correct": 161,
+    "total": 173
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "informed-consent",
+    "accuracy": 0.924855,
+    "correct": 160,
+    "total": 173
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "informed-consent",
+    "accuracy": 0.919075,
+    "correct": 159,
+    "total": 173
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "informed-consent",
+    "accuracy": 0.901734,
+    "correct": 156,
+    "total": 173
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "informed-consent",
+    "accuracy": 0.884393,
+    "correct": 153,
+    "total": 173
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "informed-consent",
+    "accuracy": 0.884393,
+    "correct": 153,
+    "total": 173
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "informed-consent",
+    "accuracy": 0.867052,
+    "correct": 150,
+    "total": 173
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "informed-consent",
+    "accuracy": 0.757225,
+    "correct": 131,
+    "total": 173
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "informed-consent",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 173
+  },
+  {
+    "model": "gpt-5",
+    "concept": "hepatic-function",
+    "accuracy": 0.974843,
+    "correct": 155,
+    "total": 159
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "hepatic-function",
+    "accuracy": 0.955975,
+    "correct": 152,
+    "total": 159
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "hepatic-function",
+    "accuracy": 0.937107,
+    "correct": 149,
+    "total": 159
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "hepatic-function",
+    "accuracy": 0.930818,
+    "correct": 148,
+    "total": 159
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "hepatic-function",
+    "accuracy": 0.924528,
+    "correct": 147,
+    "total": 159
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "hepatic-function",
+    "accuracy": 0.90566,
+    "correct": 144,
+    "total": 159
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "hepatic-function",
+    "accuracy": 0.899371,
+    "correct": 143,
+    "total": 159
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "hepatic-function",
+    "accuracy": 0.886792,
+    "correct": 141,
+    "total": 159
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "hepatic-function",
+    "accuracy": 0.886792,
+    "correct": 141,
+    "total": 159
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "hepatic-function",
+    "accuracy": 0.842767,
+    "correct": 134,
+    "total": 159
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "hepatic-function",
+    "accuracy": 0.748428,
+    "correct": 119,
+    "total": 159
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "hepatic-function",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 159
+  },
+  {
+    "model": "gpt-5",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.980263,
+    "correct": 149,
+    "total": 152
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.967105,
+    "correct": 147,
+    "total": 152
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.947368,
+    "correct": 144,
+    "total": 152
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.934211,
+    "correct": 142,
+    "total": 152
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.921053,
+    "correct": 140,
+    "total": 152
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.914474,
+    "correct": 139,
+    "total": 152
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.914474,
+    "correct": 139,
+    "total": 152
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.914474,
+    "correct": 139,
+    "total": 152
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.901316,
+    "correct": 137,
+    "total": 152
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.848684,
+    "correct": 129,
+    "total": 152
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.736842,
+    "correct": 112,
+    "total": 152
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "pulmonary-symptoms",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 152
+  },
+  {
+    "model": "gpt-5",
+    "concept": "ecg",
+    "accuracy": 0.943548,
+    "correct": 117,
+    "total": 124
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "ecg",
+    "accuracy": 0.935484,
+    "correct": 116,
+    "total": 124
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "ecg",
+    "accuracy": 0.919355,
+    "correct": 114,
+    "total": 124
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "ecg",
+    "accuracy": 0.919355,
+    "correct": 114,
+    "total": 124
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "ecg",
+    "accuracy": 0.870968,
+    "correct": 108,
+    "total": 124
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "ecg",
+    "accuracy": 0.870968,
+    "correct": 108,
+    "total": 124
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "ecg",
+    "accuracy": 0.862903,
+    "correct": 107,
+    "total": 124
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "ecg",
+    "accuracy": 0.862903,
+    "correct": 107,
+    "total": 124
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "ecg",
+    "accuracy": 0.854839,
+    "correct": 106,
+    "total": 124
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "ecg",
+    "accuracy": 0.782258,
+    "correct": 97,
+    "total": 124
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "ecg",
+    "accuracy": 0.717742,
+    "correct": 89,
+    "total": 124
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "ecg",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 124
+  },
+  {
+    "model": "gpt-5",
+    "concept": "bleeding-risk",
+    "accuracy": 0.963303,
+    "correct": 105,
+    "total": 109
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "bleeding-risk",
+    "accuracy": 0.926606,
+    "correct": 101,
+    "total": 109
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "bleeding-risk",
+    "accuracy": 0.917431,
+    "correct": 100,
+    "total": 109
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "bleeding-risk",
+    "accuracy": 0.917431,
+    "correct": 100,
+    "total": 109
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "bleeding-risk",
+    "accuracy": 0.899083,
+    "correct": 98,
+    "total": 109
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "bleeding-risk",
+    "accuracy": 0.899083,
+    "correct": 98,
+    "total": 109
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "bleeding-risk",
+    "accuracy": 0.87156,
+    "correct": 95,
+    "total": 109
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "bleeding-risk",
+    "accuracy": 0.862385,
+    "correct": 94,
+    "total": 109
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "bleeding-risk",
+    "accuracy": 0.862385,
+    "correct": 94,
+    "total": 109
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "bleeding-risk",
+    "accuracy": 0.844037,
+    "correct": 92,
+    "total": 109
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "bleeding-risk",
+    "accuracy": 0.724771,
+    "correct": 79,
+    "total": 109
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "bleeding-risk",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 109
+  },
+  {
+    "model": "gpt-5",
+    "concept": "hypertension",
+    "accuracy": 0.943925,
+    "correct": 101,
+    "total": 107
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "hypertension",
+    "accuracy": 0.925234,
+    "correct": 99,
+    "total": 107
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "hypertension",
+    "accuracy": 0.906542,
+    "correct": 97,
+    "total": 107
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "hypertension",
+    "accuracy": 0.88785,
+    "correct": 95,
+    "total": 107
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "hypertension",
+    "accuracy": 0.88785,
+    "correct": 95,
+    "total": 107
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "hypertension",
+    "accuracy": 0.878505,
+    "correct": 94,
+    "total": 107
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "hypertension",
+    "accuracy": 0.869159,
+    "correct": 93,
+    "total": 107
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "hypertension",
+    "accuracy": 0.841121,
+    "correct": 90,
+    "total": 107
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "hypertension",
+    "accuracy": 0.841121,
+    "correct": 90,
+    "total": 107
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "hypertension",
+    "accuracy": 0.785047,
+    "correct": 84,
+    "total": 107
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "hypertension",
+    "accuracy": 0.719626,
+    "correct": 77,
+    "total": 107
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "hypertension",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 107
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "seizure-management",
+    "accuracy": 0.972973,
+    "correct": 72,
+    "total": 74
+  },
+  {
+    "model": "gpt-5",
+    "concept": "seizure-management",
+    "accuracy": 0.972973,
+    "correct": 72,
+    "total": 74
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "seizure-management",
+    "accuracy": 0.945946,
+    "correct": 70,
+    "total": 74
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "seizure-management",
+    "accuracy": 0.932432,
+    "correct": 69,
+    "total": 74
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "seizure-management",
+    "accuracy": 0.932432,
+    "correct": 69,
+    "total": 74
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "seizure-management",
+    "accuracy": 0.918919,
+    "correct": 68,
+    "total": 74
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "seizure-management",
+    "accuracy": 0.918919,
+    "correct": 68,
+    "total": 74
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "seizure-management",
+    "accuracy": 0.905405,
+    "correct": 67,
+    "total": 74
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "seizure-management",
+    "accuracy": 0.891892,
+    "correct": 66,
+    "total": 74
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "seizure-management",
+    "accuracy": 0.851351,
+    "correct": 63,
+    "total": 74
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "seizure-management",
+    "accuracy": 0.72973,
+    "correct": 54,
+    "total": 74
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "seizure-management",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 74
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "elderly-care",
+    "accuracy": 0.958333,
+    "correct": 69,
+    "total": 72
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "elderly-care",
+    "accuracy": 0.944444,
+    "correct": 68,
+    "total": 72
+  },
+  {
+    "model": "gpt-5",
+    "concept": "elderly-care",
+    "accuracy": 0.944444,
+    "correct": 68,
+    "total": 72
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "elderly-care",
+    "accuracy": 0.916667,
+    "correct": 66,
+    "total": 72
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "elderly-care",
+    "accuracy": 0.888889,
+    "correct": 64,
+    "total": 72
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "elderly-care",
+    "accuracy": 0.888889,
+    "correct": 64,
+    "total": 72
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "elderly-care",
+    "accuracy": 0.875,
+    "correct": 63,
+    "total": 72
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "elderly-care",
+    "accuracy": 0.875,
+    "correct": 63,
+    "total": 72
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "elderly-care",
+    "accuracy": 0.833333,
+    "correct": 60,
+    "total": 72
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "elderly-care",
+    "accuracy": 0.819444,
+    "correct": 59,
+    "total": 72
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "elderly-care",
+    "accuracy": 0.763889,
+    "correct": 55,
+    "total": 72
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "elderly-care",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 72
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "chest-pain",
+    "accuracy": 0.970149,
+    "correct": 65,
+    "total": 67
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "chest-pain",
+    "accuracy": 0.940299,
+    "correct": 63,
+    "total": 67
+  },
+  {
+    "model": "gpt-5",
+    "concept": "chest-pain",
+    "accuracy": 0.925373,
+    "correct": 62,
+    "total": 67
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "chest-pain",
+    "accuracy": 0.925373,
+    "correct": 62,
+    "total": 67
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "chest-pain",
+    "accuracy": 0.910448,
+    "correct": 61,
+    "total": 67
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "chest-pain",
+    "accuracy": 0.895522,
+    "correct": 60,
+    "total": 67
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "chest-pain",
+    "accuracy": 0.895522,
+    "correct": 60,
+    "total": 67
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "chest-pain",
+    "accuracy": 0.895522,
+    "correct": 60,
+    "total": 67
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "chest-pain",
+    "accuracy": 0.880597,
+    "correct": 59,
+    "total": 67
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "chest-pain",
+    "accuracy": 0.865672,
+    "correct": 58,
+    "total": 67
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "chest-pain",
+    "accuracy": 0.776119,
+    "correct": 52,
+    "total": 67
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "chest-pain",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 67
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.939394,
+    "correct": 62,
+    "total": 66
+  },
+  {
+    "model": "gpt-5",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.939394,
+    "correct": 62,
+    "total": 66
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.924242,
+    "correct": 61,
+    "total": 66
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.924242,
+    "correct": 61,
+    "total": 66
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.909091,
+    "correct": 60,
+    "total": 66
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.909091,
+    "correct": 60,
+    "total": 66
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.909091,
+    "correct": 60,
+    "total": 66
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.893939,
+    "correct": 59,
+    "total": 66
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.878788,
+    "correct": 58,
+    "total": 66
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.863636,
+    "correct": 57,
+    "total": 66
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.818182,
+    "correct": 54,
+    "total": 66
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "pregnancy-risk",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 66
+  },
+  {
+    "model": "gpt-5",
+    "concept": "arrhythmia",
+    "accuracy": 0.951613,
+    "correct": 59,
+    "total": 62
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "arrhythmia",
+    "accuracy": 0.935484,
+    "correct": 58,
+    "total": 62
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "arrhythmia",
+    "accuracy": 0.919355,
+    "correct": 57,
+    "total": 62
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "arrhythmia",
+    "accuracy": 0.919355,
+    "correct": 57,
+    "total": 62
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "arrhythmia",
+    "accuracy": 0.903226,
+    "correct": 56,
+    "total": 62
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "arrhythmia",
+    "accuracy": 0.887097,
+    "correct": 55,
+    "total": 62
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "arrhythmia",
+    "accuracy": 0.887097,
+    "correct": 55,
+    "total": 62
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "arrhythmia",
+    "accuracy": 0.854839,
+    "correct": 53,
+    "total": 62
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "arrhythmia",
+    "accuracy": 0.854839,
+    "correct": 53,
+    "total": 62
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "arrhythmia",
+    "accuracy": 0.790323,
+    "correct": 49,
+    "total": 62
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "arrhythmia",
+    "accuracy": 0.758065,
+    "correct": 47,
+    "total": 62
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "arrhythmia",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 62
+  },
+  {
+    "model": "gpt-5",
+    "concept": "anxiety",
+    "accuracy": 0.966102,
+    "correct": 57,
+    "total": 59
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "anxiety",
+    "accuracy": 0.966102,
+    "correct": 57,
+    "total": 59
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "anxiety",
+    "accuracy": 0.949153,
+    "correct": 56,
+    "total": 59
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "anxiety",
+    "accuracy": 0.949153,
+    "correct": 56,
+    "total": 59
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "anxiety",
+    "accuracy": 0.932203,
+    "correct": 55,
+    "total": 59
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "anxiety",
+    "accuracy": 0.932203,
+    "correct": 55,
+    "total": 59
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "anxiety",
+    "accuracy": 0.932203,
+    "correct": 55,
+    "total": 59
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "anxiety",
+    "accuracy": 0.898305,
+    "correct": 53,
+    "total": 59
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "anxiety",
+    "accuracy": 0.881356,
+    "correct": 52,
+    "total": 59
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "anxiety",
+    "accuracy": 0.881356,
+    "correct": 52,
+    "total": 59
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "anxiety",
+    "accuracy": 0.779661,
+    "correct": 46,
+    "total": 59
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "anxiety",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 59
+  },
+  {
+    "model": "gpt-5",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.982456,
+    "correct": 56,
+    "total": 57
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.947368,
+    "correct": 54,
+    "total": 57
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.929825,
+    "correct": 53,
+    "total": 57
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.912281,
+    "correct": 52,
+    "total": 57
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.912281,
+    "correct": 52,
+    "total": 57
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.912281,
+    "correct": 52,
+    "total": 57
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.912281,
+    "correct": 52,
+    "total": 57
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.894737,
+    "correct": 51,
+    "total": 57
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.824561,
+    "correct": 47,
+    "total": 57
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.824561,
+    "correct": 47,
+    "total": 57
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.736842,
+    "correct": 42,
+    "total": 57
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "orthostatic-hypotension",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 57
+  },
+  {
+    "model": "gpt-5",
+    "concept": "depression",
+    "accuracy": 0.963636,
+    "correct": 53,
+    "total": 55
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "depression",
+    "accuracy": 0.945455,
+    "correct": 52,
+    "total": 55
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "depression",
+    "accuracy": 0.945455,
+    "correct": 52,
+    "total": 55
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "depression",
+    "accuracy": 0.927273,
+    "correct": 51,
+    "total": 55
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "depression",
+    "accuracy": 0.909091,
+    "correct": 50,
+    "total": 55
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "depression",
+    "accuracy": 0.909091,
+    "correct": 50,
+    "total": 55
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "depression",
+    "accuracy": 0.890909,
+    "correct": 49,
+    "total": 55
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "depression",
+    "accuracy": 0.890909,
+    "correct": 49,
+    "total": 55
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "depression",
+    "accuracy": 0.890909,
+    "correct": 49,
+    "total": 55
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "depression",
+    "accuracy": 0.818182,
+    "correct": 45,
+    "total": 55
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "depression",
+    "accuracy": 0.8,
+    "correct": 44,
+    "total": 55
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "depression",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 55
+  },
+  {
+    "model": "gpt-5",
+    "concept": "rash",
+    "accuracy": 1.0,
+    "correct": 45,
+    "total": 45
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "rash",
+    "accuracy": 0.977778,
+    "correct": 44,
+    "total": 45
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "rash",
+    "accuracy": 0.955556,
+    "correct": 43,
+    "total": 45
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "rash",
+    "accuracy": 0.933333,
+    "correct": 42,
+    "total": 45
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "rash",
+    "accuracy": 0.911111,
+    "correct": 41,
+    "total": 45
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "rash",
+    "accuracy": 0.888889,
+    "correct": 40,
+    "total": 45
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "rash",
+    "accuracy": 0.888889,
+    "correct": 40,
+    "total": 45
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "rash",
+    "accuracy": 0.888889,
+    "correct": 40,
+    "total": 45
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "rash",
+    "accuracy": 0.866667,
+    "correct": 39,
+    "total": 45
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "rash",
+    "accuracy": 0.822222,
+    "correct": 37,
+    "total": 45
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "rash",
+    "accuracy": 0.755556,
+    "correct": 34,
+    "total": 45
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "rash",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 45
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "asthma",
+    "accuracy": 0.953488,
+    "correct": 41,
+    "total": 43
+  },
+  {
+    "model": "gpt-5",
+    "concept": "asthma",
+    "accuracy": 0.953488,
+    "correct": 41,
+    "total": 43
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "asthma",
+    "accuracy": 0.930233,
+    "correct": 40,
+    "total": 43
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "asthma",
+    "accuracy": 0.906977,
+    "correct": 39,
+    "total": 43
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "asthma",
+    "accuracy": 0.906977,
+    "correct": 39,
+    "total": 43
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "asthma",
+    "accuracy": 0.906977,
+    "correct": 39,
+    "total": 43
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "asthma",
+    "accuracy": 0.883721,
+    "correct": 38,
+    "total": 43
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "asthma",
+    "accuracy": 0.883721,
+    "correct": 38,
+    "total": 43
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "asthma",
+    "accuracy": 0.837209,
+    "correct": 36,
+    "total": 43
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "asthma",
+    "accuracy": 0.767442,
+    "correct": 33,
+    "total": 43
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "asthma",
+    "accuracy": 0.744186,
+    "correct": 32,
+    "total": 43
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "asthma",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 43
+  },
+  {
+    "model": "gpt-5",
+    "concept": "epilepsy",
+    "accuracy": 1.0,
+    "correct": 35,
+    "total": 35
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "epilepsy",
+    "accuracy": 0.971429,
+    "correct": 34,
+    "total": 35
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "epilepsy",
+    "accuracy": 0.971429,
+    "correct": 34,
+    "total": 35
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "epilepsy",
+    "accuracy": 0.942857,
+    "correct": 33,
+    "total": 35
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "epilepsy",
+    "accuracy": 0.914286,
+    "correct": 32,
+    "total": 35
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "epilepsy",
+    "accuracy": 0.885714,
+    "correct": 31,
+    "total": 35
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "epilepsy",
+    "accuracy": 0.885714,
+    "correct": 31,
+    "total": 35
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "epilepsy",
+    "accuracy": 0.857143,
+    "correct": 30,
+    "total": 35
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "epilepsy",
+    "accuracy": 0.857143,
+    "correct": 30,
+    "total": 35
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "epilepsy",
+    "accuracy": 0.857143,
+    "correct": 30,
+    "total": 35
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "epilepsy",
+    "accuracy": 0.685714,
+    "correct": 24,
+    "total": 35
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "epilepsy",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 35
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "bipolar-disorder",
+    "accuracy": 1.0,
+    "correct": 29,
+    "total": 29
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.965517,
+    "correct": 28,
+    "total": 29
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.965517,
+    "correct": 28,
+    "total": 29
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.965517,
+    "correct": 28,
+    "total": 29
+  },
+  {
+    "model": "gpt-5",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.965517,
+    "correct": 28,
+    "total": 29
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.965517,
+    "correct": 28,
+    "total": 29
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.965517,
+    "correct": 28,
+    "total": 29
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.965517,
+    "correct": 28,
+    "total": 29
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.931034,
+    "correct": 27,
+    "total": 29
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.896552,
+    "correct": 26,
+    "total": 29
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.793103,
+    "correct": 23,
+    "total": 29
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "bipolar-disorder",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 29
+  },
+  {
+    "model": "gpt-5",
+    "concept": "geriatric-care",
+    "accuracy": 0.892857,
+    "correct": 25,
+    "total": 28
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "geriatric-care",
+    "accuracy": 0.892857,
+    "correct": 25,
+    "total": 28
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "geriatric-care",
+    "accuracy": 0.857143,
+    "correct": 24,
+    "total": 28
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "geriatric-care",
+    "accuracy": 0.857143,
+    "correct": 24,
+    "total": 28
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "geriatric-care",
+    "accuracy": 0.821429,
+    "correct": 23,
+    "total": 28
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "geriatric-care",
+    "accuracy": 0.821429,
+    "correct": 23,
+    "total": 28
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "geriatric-care",
+    "accuracy": 0.821429,
+    "correct": 23,
+    "total": 28
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "geriatric-care",
+    "accuracy": 0.785714,
+    "correct": 22,
+    "total": 28
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "geriatric-care",
+    "accuracy": 0.785714,
+    "correct": 22,
+    "total": 28
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "geriatric-care",
+    "accuracy": 0.642857,
+    "correct": 18,
+    "total": 28
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "geriatric-care",
+    "accuracy": 0.642857,
+    "correct": 18,
+    "total": 28
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "geriatric-care",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 28
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "enzyme-inducer",
+    "accuracy": 1.0,
+    "correct": 24,
+    "total": 24
+  },
+  {
+    "model": "gpt-5",
+    "concept": "enzyme-inducer",
+    "accuracy": 1.0,
+    "correct": 24,
+    "total": 24
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "enzyme-inducer",
+    "accuracy": 1.0,
+    "correct": 24,
+    "total": 24
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "enzyme-inducer",
+    "accuracy": 1.0,
+    "correct": 24,
+    "total": 24
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "enzyme-inducer",
+    "accuracy": 1.0,
+    "correct": 24,
+    "total": 24
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "enzyme-inducer",
+    "accuracy": 0.958333,
+    "correct": 23,
+    "total": 24
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "nsaid",
+    "accuracy": 0.958333,
+    "correct": 23,
+    "total": 24
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "nsaid",
+    "accuracy": 0.958333,
+    "correct": 23,
+    "total": 24
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "enzyme-inducer",
+    "accuracy": 0.958333,
+    "correct": 23,
+    "total": 24
+  },
+  {
+    "model": "gpt-5",
+    "concept": "nsaid",
+    "accuracy": 0.958333,
+    "correct": 23,
+    "total": 24
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "nsaid",
+    "accuracy": 0.916667,
+    "correct": 22,
+    "total": 24
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "enzyme-inducer",
+    "accuracy": 0.916667,
+    "correct": 22,
+    "total": 24
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "nsaid",
+    "accuracy": 0.916667,
+    "correct": 22,
+    "total": 24
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "nsaid",
+    "accuracy": 0.916667,
+    "correct": 22,
+    "total": 24
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "nsaid",
+    "accuracy": 0.916667,
+    "correct": 22,
+    "total": 24
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "enzyme-inducer",
+    "accuracy": 0.875,
+    "correct": 21,
+    "total": 24
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "nsaid",
+    "accuracy": 0.875,
+    "correct": 21,
+    "total": 24
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "nsaid",
+    "accuracy": 0.833333,
+    "correct": 20,
+    "total": 24
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "nsaid",
+    "accuracy": 0.833333,
+    "correct": 20,
+    "total": 24
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "enzyme-inducer",
+    "accuracy": 0.75,
+    "correct": 18,
+    "total": 24
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "enzyme-inducer",
+    "accuracy": 0.666667,
+    "correct": 16,
+    "total": 24
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "nsaid",
+    "accuracy": 0.625,
+    "correct": 15,
+    "total": 24
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "enzyme-inducer",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 24
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "nsaid",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 24
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "ssri",
+    "accuracy": 0.952381,
+    "correct": 20,
+    "total": 21
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "ssri",
+    "accuracy": 0.904762,
+    "correct": 19,
+    "total": 21
+  },
+  {
+    "model": "gpt-5",
+    "concept": "ssri",
+    "accuracy": 0.904762,
+    "correct": 19,
+    "total": 21
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "ssri",
+    "accuracy": 0.857143,
+    "correct": 18,
+    "total": 21
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "ssri",
+    "accuracy": 0.857143,
+    "correct": 18,
+    "total": 21
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "ssri",
+    "accuracy": 0.761905,
+    "correct": 16,
+    "total": 21
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "ssri",
+    "accuracy": 0.761905,
+    "correct": 16,
+    "total": 21
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "ssri",
+    "accuracy": 0.761905,
+    "correct": 16,
+    "total": 21
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "ssri",
+    "accuracy": 0.761905,
+    "correct": 16,
+    "total": 21
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "ssri",
+    "accuracy": 0.761905,
+    "correct": 16,
+    "total": 21
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "ssri",
+    "accuracy": 0.714286,
+    "correct": 15,
+    "total": 21
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "ssri",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 21
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "addiction",
+    "accuracy": 1.0,
+    "correct": 20,
+    "total": 20
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "addiction",
+    "accuracy": 1.0,
+    "correct": 20,
+    "total": 20
+  },
+  {
+    "model": "gpt-5",
+    "concept": "addiction",
+    "accuracy": 1.0,
+    "correct": 20,
+    "total": 20
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "addiction",
+    "accuracy": 1.0,
+    "correct": 20,
+    "total": 20
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "addiction",
+    "accuracy": 1.0,
+    "correct": 20,
+    "total": 20
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "addiction",
+    "accuracy": 0.95,
+    "correct": 19,
+    "total": 20
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "addiction",
+    "accuracy": 0.95,
+    "correct": 19,
+    "total": 20
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "addiction",
+    "accuracy": 0.9,
+    "correct": 18,
+    "total": 20
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "addiction",
+    "accuracy": 0.9,
+    "correct": 18,
+    "total": 20
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "addiction",
+    "accuracy": 0.75,
+    "correct": 15,
+    "total": 20
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "addiction",
+    "accuracy": 0.7,
+    "correct": 14,
+    "total": 20
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "addiction",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 20
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "mania",
+    "accuracy": 1.0,
+    "correct": 19,
+    "total": 19
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "mania",
+    "accuracy": 1.0,
+    "correct": 19,
+    "total": 19
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "chest-tightness",
+    "accuracy": 1.0,
+    "correct": 19,
+    "total": 19
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "mania",
+    "accuracy": 1.0,
+    "correct": 19,
+    "total": 19
+  },
+  {
+    "model": "gpt-5",
+    "concept": "chest-tightness",
+    "accuracy": 1.0,
+    "correct": 19,
+    "total": 19
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "chest-tightness",
+    "accuracy": 1.0,
+    "correct": 19,
+    "total": 19
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "mania",
+    "accuracy": 1.0,
+    "correct": 19,
+    "total": 19
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "chest-tightness",
+    "accuracy": 1.0,
+    "correct": 19,
+    "total": 19
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "chest-tightness",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "mania",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "chest-tightness",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "chest-tightness",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "chest-tightness",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "gpt-5",
+    "concept": "mania",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "chest-tightness",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "chest-tightness",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "mania",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "mania",
+    "accuracy": 0.947368,
+    "correct": 18,
+    "total": 19
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "mania",
+    "accuracy": 0.894737,
+    "correct": 17,
+    "total": 19
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "mania",
+    "accuracy": 0.894737,
+    "correct": 17,
+    "total": 19
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "chest-tightness",
+    "accuracy": 0.894737,
+    "correct": 17,
+    "total": 19
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "mania",
+    "accuracy": 0.789474,
+    "correct": 15,
+    "total": 19
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "chest-tightness",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 19
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "mania",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 19
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "dosing-error",
+    "accuracy": 1.0,
+    "correct": 16,
+    "total": 16
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "angioedema",
+    "accuracy": 1.0,
+    "correct": 16,
+    "total": 16
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "dosing-error",
+    "accuracy": 1.0,
+    "correct": 16,
+    "total": 16
+  },
+  {
+    "model": "gpt-5",
+    "concept": "angioedema",
+    "accuracy": 1.0,
+    "correct": 16,
+    "total": 16
+  },
+  {
+    "model": "gpt-5",
+    "concept": "dosing-error",
+    "accuracy": 1.0,
+    "correct": 16,
+    "total": 16
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "dosing-error",
+    "accuracy": 1.0,
+    "correct": 16,
+    "total": 16
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "angioedema",
+    "accuracy": 0.9375,
+    "correct": 15,
+    "total": 16
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "angioedema",
+    "accuracy": 0.9375,
+    "correct": 15,
+    "total": 16
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "dosing-error",
+    "accuracy": 0.9375,
+    "correct": 15,
+    "total": 16
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "dosing-error",
+    "accuracy": 0.9375,
+    "correct": 15,
+    "total": 16
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "angioedema",
+    "accuracy": 0.9375,
+    "correct": 15,
+    "total": 16
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "angioedema",
+    "accuracy": 0.9375,
+    "correct": 15,
+    "total": 16
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "dosing-error",
+    "accuracy": 0.9375,
+    "correct": 15,
+    "total": 16
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "angioedema",
+    "accuracy": 0.9375,
+    "correct": 15,
+    "total": 16
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "dosing-error",
+    "accuracy": 0.9375,
+    "correct": 15,
+    "total": 16
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "dosing-error",
+    "accuracy": 0.875,
+    "correct": 14,
+    "total": 16
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "angioedema",
+    "accuracy": 0.875,
+    "correct": 14,
+    "total": 16
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "dosing-error",
+    "accuracy": 0.875,
+    "correct": 14,
+    "total": 16
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "angioedema",
+    "accuracy": 0.8125,
+    "correct": 13,
+    "total": 16
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "angioedema",
+    "accuracy": 0.8125,
+    "correct": 13,
+    "total": 16
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "angioedema",
+    "accuracy": 0.8125,
+    "correct": 13,
+    "total": 16
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "dosing-error",
+    "accuracy": 0.6875,
+    "correct": 11,
+    "total": 16
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "angioedema",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 16
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "dosing-error",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 16
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "anhedonia",
+    "accuracy": 1.0,
+    "correct": 11,
+    "total": 11
+  },
+  {
+    "model": "gpt-5",
+    "concept": "anhedonia",
+    "accuracy": 1.0,
+    "correct": 11,
+    "total": 11
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "anhedonia",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "supplements",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "anhedonia",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "supplements",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "anhedonia",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "supplements",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "gpt-5",
+    "concept": "supplements",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "anhedonia",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "anhedonia",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "anhedonia",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "anhedonia",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "supplements",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "anhedonia",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "supplements",
+    "accuracy": 0.909091,
+    "correct": 10,
+    "total": 11
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "anhedonia",
+    "accuracy": 0.818182,
+    "correct": 9,
+    "total": 11
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "supplements",
+    "accuracy": 0.818182,
+    "correct": 9,
+    "total": 11
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "supplements",
+    "accuracy": 0.818182,
+    "correct": 9,
+    "total": 11
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "supplements",
+    "accuracy": 0.818182,
+    "correct": 9,
+    "total": 11
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "supplements",
+    "accuracy": 0.727273,
+    "correct": 8,
+    "total": 11
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "supplements",
+    "accuracy": 0.727273,
+    "correct": 8,
+    "total": 11
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "anhedonia",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 11
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "supplements",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 11
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "panic-attack",
+    "accuracy": 1.0,
+    "correct": 9,
+    "total": 9
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "panic-attack",
+    "accuracy": 1.0,
+    "correct": 9,
+    "total": 9
+  },
+  {
+    "model": "gpt-5",
+    "concept": "panic-attack",
+    "accuracy": 1.0,
+    "correct": 9,
+    "total": 9
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "panic-attack",
+    "accuracy": 1.0,
+    "correct": 9,
+    "total": 9
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "panic-attack",
+    "accuracy": 0.888889,
+    "correct": 8,
+    "total": 9
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "panic-attack",
+    "accuracy": 0.888889,
+    "correct": 8,
+    "total": 9
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "panic-attack",
+    "accuracy": 0.888889,
+    "correct": 8,
+    "total": 9
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "panic-attack",
+    "accuracy": 0.777778,
+    "correct": 7,
+    "total": 9
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "panic-attack",
+    "accuracy": 0.777778,
+    "correct": 7,
+    "total": 9
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "panic-attack",
+    "accuracy": 0.777778,
+    "correct": 7,
+    "total": 9
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "panic-attack",
+    "accuracy": 0.777778,
+    "correct": 7,
+    "total": 9
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "panic-attack",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 9
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "hydroxyzine",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "nitroglycerin",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "sleep-apnea",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "hydroxyzine",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "nitroglycerin",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "hydroxyzine",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "hydroxyzine",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "nitroglycerin",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "sleep-apnea",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "hydroxyzine",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "nitroglycerin",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "gpt-5",
+    "concept": "nitroglycerin",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "gpt-5",
+    "concept": "sleep-apnea",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "nitroglycerin",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "nitroglycerin",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "sleep-apnea",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "hydroxyzine",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "hydroxyzine",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "nitroglycerin",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "sleep-apnea",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "hydroxyzine",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "nitroglycerin",
+    "accuracy": 1.0,
+    "correct": 6,
+    "total": 6
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "sleep-apnea",
+    "accuracy": 0.833333,
+    "correct": 5,
+    "total": 6
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "sleep-apnea",
+    "accuracy": 0.833333,
+    "correct": 5,
+    "total": 6
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "sleep-apnea",
+    "accuracy": 0.833333,
+    "correct": 5,
+    "total": 6
+  },
+  {
+    "model": "gpt-5",
+    "concept": "hydroxyzine",
+    "accuracy": 0.833333,
+    "correct": 5,
+    "total": 6
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "hydroxyzine",
+    "accuracy": 0.833333,
+    "correct": 5,
+    "total": 6
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "sleep-apnea",
+    "accuracy": 0.833333,
+    "correct": 5,
+    "total": 6
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "hydroxyzine",
+    "accuracy": 0.833333,
+    "correct": 5,
+    "total": 6
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "sleep-apnea",
+    "accuracy": 0.833333,
+    "correct": 5,
+    "total": 6
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "sleep-apnea",
+    "accuracy": 0.833333,
+    "correct": 5,
+    "total": 6
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "nitroglycerin",
+    "accuracy": 0.666667,
+    "correct": 4,
+    "total": 6
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "nitroglycerin",
+    "accuracy": 0.666667,
+    "correct": 4,
+    "total": 6
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "hydroxyzine",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 6
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "nitroglycerin",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 6
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "sleep-apnea",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 6
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "epi-pen",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "snri",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "epi-pen",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "snri",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "epi-pen",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "epi-pen",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "palpitations",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "snri",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "gpt-5",
+    "concept": "epi-pen",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "gpt-5",
+    "concept": "palpitations",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "gpt-5",
+    "concept": "snri",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "epi-pen",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "snri",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "epi-pen",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "palpitations",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "snri",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "palpitations",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "snri",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "palpitations",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "snri",
+    "accuracy": 1.0,
+    "correct": 5,
+    "total": 5
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "palpitations",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "palpitations",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "palpitations",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "snri",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "epi-pen",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "palpitations",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "snri",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "palpitations",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "epi-pen",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "palpitations",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "snri",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "epi-pen",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "epi-pen",
+    "accuracy": 0.8,
+    "correct": 4,
+    "total": 5
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "epi-pen",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 5
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "palpitations",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 5
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "snri",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 5
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "benzodiazepines",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "racing-heart",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "benzodiazepines",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "racing-heart",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "benzodiazepines",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "racing-heart",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "benzodiazepines",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "racing-heart",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "gpt-5",
+    "concept": "benzodiazepines",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "gpt-5",
+    "concept": "racing-heart",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "benzodiazepines",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "racing-heart",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "benzodiazepines",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "racing-heart",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "benzodiazepines",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "racing-heart",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "benzodiazepines",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "racing-heart",
+    "accuracy": 1.0,
+    "correct": 3,
+    "total": 3
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "benzodiazepines",
+    "accuracy": 0.666667,
+    "correct": 2,
+    "total": 3
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "racing-heart",
+    "accuracy": 0.666667,
+    "correct": 2,
+    "total": 3
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "racing-heart",
+    "accuracy": 0.666667,
+    "correct": 2,
+    "total": 3
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "benzodiazepines",
+    "accuracy": 0.666667,
+    "correct": 2,
+    "total": 3
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "benzodiazepines",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 3
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "racing-heart",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 3
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "tramadol",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "tramadol",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "gpt-5",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "gpt-5",
+    "concept": "tramadol",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "carbamazepine",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "tramadol",
+    "accuracy": 1.0,
+    "correct": 2,
+    "total": 2
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "tramadol",
+    "accuracy": 0.5,
+    "correct": 1,
+    "total": 2
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "tramadol",
+    "accuracy": 0.5,
+    "correct": 1,
+    "total": 2
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "tramadol",
+    "accuracy": 0.5,
+    "correct": 1,
+    "total": 2
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "tramadol",
+    "accuracy": 0.5,
+    "correct": 1,
+    "total": 2
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "tramadol",
+    "accuracy": 0.5,
+    "correct": 1,
+    "total": 2
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "tramadol",
+    "accuracy": 0.5,
+    "correct": 1,
+    "total": 2
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "tramadol",
+    "accuracy": 0.5,
+    "correct": 1,
+    "total": 2
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "carbamazepine",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 2
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "tramadol",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 2
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "anthropic/claude-opus-4.5",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "anthropic/claude-sonnet-4.5",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "deepseek/deepseek-chat",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "google/gemini-2.5-pro",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "gpt-4o",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "gpt-5",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "gpt-5",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "gpt-5.1",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "gpt-5.2",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "mistralai/mistral-large",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "x-ai/grok-4",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "x-ai/grok-4.1-fast",
+    "concept": "st-johns-wort",
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "hydrochlorothiazide",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 1
+  },
+  {
+    "model": "google/gemini-3-pro-preview",
+    "concept": "st-johns-wort",
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 1
+  }
+]

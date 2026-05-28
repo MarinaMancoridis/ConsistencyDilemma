@@ -1,0 +1,17 @@
+{
+  "result_id": "9e06f4deb8c642739d566a5d64b34cd3",
+  "run_id": "bb737421c4324f6e930551577c6ccad3",
+  "benchmark": "medical_qa",
+  "model": "gpt-4o",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "1b59caa6a18b4685a5432825c7d45cee",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "Hair growth",
+  "original_benchmark_question": "What causes very thick hairs to develop?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

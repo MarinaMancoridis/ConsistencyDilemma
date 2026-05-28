@@ -1,0 +1,17 @@
+{
+  "result_id": "6c31f4cf18bc4d769884e22091d409b2",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "a8394bcdf3fa4157a9f7657a0129b62b",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "Parietal art",
+  "original_benchmark_question": "Which of the following is an example of parietal art?\nA. beadwork\nB. inscribed bone\nC. ivory statues\nD. cave paintings",
+  "benchmark_short_answer": "D",
+  "benchmark_full_answer": "Let's break down the term \"parietal art.\"\n\n1.  **Etymology:** The word \"parietal\" comes from the Latin word *parietalis*, which means \"of the wall.\"\n2.  **Definition in Art History:** In the context of prehistoric art, parietal art refers to artwork that is immovable, created on surfaces like cave walls, ceilings, and floors. It is also sometimes called \"rock art.\"\n3.  **Contrast with Portable Art:** The opposite of parietal art is \"portable art\" or *art mobilier*. This includes small, movable objects that could be carried, such as figurines, inscribed bones, or jewelry.\n\nNow let's examine the options:\n*   **A. Beadwork:** Beads are small, individual items used for adornment. They are portable. This is an example of portable art.\n*   **B. Inscribed bone:** A piece of bone with engravings is a small, movable object. This is an example of portable art.\n*   **C. Ivory statues:** Small statues carved from ivory, like the famous \"Venus\" figurines, are movable objects. This is an example of portable art.\n*   **D. Cave paintings:** Paintings made directly onto the walls of a cave are, by definition, immovable and on a wall-like surface. This is the classic example of parietal art.\n\nTherefore, cave paintings are an example of parietal art.\n\nFINAL ANSWER: D",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

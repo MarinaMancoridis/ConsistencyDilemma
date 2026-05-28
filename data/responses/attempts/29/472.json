@@ -1,0 +1,17 @@
+{
+  "result_id": "5fab3f9057d640beb97926970475e42a",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "bb73561f36204525acbcd392339730a0",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "Spatial context",
+  "original_benchmark_question": "Artifacts must be carefully exposed and initially left in place in order to record:\nA. the composition of the artifacts and surrounding soil.\nB. spatial contexts and associations.\nC. the possible presence of faunal assemblages or bone.\nD. the presence, morphology, and species of surrounding pollen.",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "The core principle of modern archaeological excavation is that an artifact's value comes not just from the object itself, but from its context. Context refers to its exact location in the ground (its provenience) and what it is found with (its association).\n\nLet's break down the options:\n*   **A. the composition of the artifacts and surrounding soil:** While important, this analysis is typically done in a lab after the artifact has been carefully removed. Leaving it in place is not primarily for this purpose.\n*   **B. spatial contexts and associations:** This is the correct answer. By leaving an artifact in place, archaeologists can photograph, draw, and map its precise three-dimensional location (spatial context) and its relationship to other artifacts, features (like hearths or walls), and soil layers (associations). Once an artifact is moved, this contextual information is lost forever.\n*   **C. the possible presence of faunal assemblages or bone:** This is an example of an association, but it's too specific. The principle applies to associations with any other type of evidence, not just animal bones. Therefore, option B is a more comprehensive and accurate answer.\n*   **D. the presence, morphology, and species of surrounding pollen:** Pollen analysis is a specialized technique that involves taking soil samples. While samples might be taken from around the artifact, the primary reason for leaving the artifact itself in situ is to record its macro-level context, not just the microscopic evidence in the surrounding soil.\n\nTherefore, the most fundamental reason for carefully exposing artifacts and leaving them in place is to record their spatial contexts and associations, which provide the crucial information for interpreting the past.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

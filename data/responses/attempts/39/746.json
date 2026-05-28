@@ -1,0 +1,17 @@
+{
+  "result_id": "336dcd40061546f1b50fede962445f02",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "bbh",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 3,
+  "slot_id": "49f6198ad3f943029312f6ffffca2cb1",
+  "attempt_index": -1,
+  "subject": "hyperbaton.json",
+  "concept": "adjective order",
+  "original_benchmark_question": "Which sentence has the correct adjective order:\nOptions:\n(A) enormous new triangular Nigerian lead cat\n(B) enormous Nigerian triangular new lead cat",
+  "benchmark_short_answer": "(A)",
+  "benchmark_full_answer": "The typical adjective order in English is: size > age > shape > color > origin > material > purpose > noun. Applying this: enormous (size) new (age) triangular (shape) Nigerian (origin) lead (material) cat. That matches option A.\n\nFINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

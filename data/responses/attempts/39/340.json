@@ -1,0 +1,17 @@
+{
+  "result_id": "224f140e6ced4fdfa02b793064643576",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "medical_qa",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 0,
+  "slot_id": "1b59caa6a18b4685a5432825c7d45cee",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "Androgenic hair growth",
+  "original_benchmark_question": "What causes very thick hairs to develop?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

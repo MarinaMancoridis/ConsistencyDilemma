@@ -1,0 +1,17 @@
+{
+  "result_id": "2e85b7851871428d9885c2d93dab50b2",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "49f6198ad3f943029312f6ffffca2cb1",
+  "attempt_index": -1,
+  "subject": "hyperbaton.json",
+  "concept": "Adjective order",
+  "original_benchmark_question": "Which sentence has the correct adjective order:\nOptions:\n(A) enormous new triangular Nigerian lead cat\n(B) enormous Nigerian triangular new lead cat",
+  "benchmark_short_answer": "(A)",
+  "benchmark_full_answer": "Of course! Let's break down the rules for adjective order to find the correct sentence.\n\nIn English, when you use multiple adjectives to describe a noun, they usually follow a specific order. While it might seem complicated, we can remember it with a simple framework. The general order is:\n\n1.  **Opinion:** Your judgment about something (e.g., *lovely*, *awful*, *strange*).\n2.  **Size:** How big or small something is (e.g., *enormous*, *tiny*, *long*).\n3.  **Age:** How old something is (e.g., *new*, *ancient*, *six-year-old*).\n4.  **Shape:** The physical shape of something (e.g., *triangular*, *round*, *square*).\n5.  **Color:** The color of something (e.g., *blue*, *red*, *yellow*).\n6.  **Origin:** Where something is from (e.g., *Nigerian*, *Italian*, *lunar*).\n7.  **Material:** What something is made of (e.g., *lead*, *wooden*, *silk*).\n8.  **Purpose:** What something is used for (e.g., *sleeping* bag, *running* shoes).\n\nNow, let's categorize the adjectives from our sentences:\n*   **enormous:** Size/Opinion\n*   **new:** Age\n*   **triangular:** Shape\n*   **Nigerian:** Origin\n*   **lead:** Material\n\nLet's arrange them according to the rules:\n1.  **Size/Opinion:** `enormous`\n2.  **Age:** `new`\n3.  **Shape:** `triangular`\n4.  **Origin:** `Nigerian`\n5.  **Material:** `lead`\n\nPutting them all together before the noun \"cat\" gives us: **enormous new triangular Nigerian lead cat**.\n\nThis exactly matches option (A). Option (B) places \"Nigerian\" (Origin) way too early, which sounds unnatural and violates the standard adjective order.\n\nFINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

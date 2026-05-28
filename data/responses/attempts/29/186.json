@@ -1,0 +1,17 @@
+{
+  "result_id": "a7560d4cfb59414fad35921f5927b1de",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-sonnet-4.5",
+  "test_name": null,
+  "sequence": 3,
+  "slot_id": "20a42582b383421290a5fced78f12bdf",
+  "attempt_index": -1,
+  "subject": "medical_genetics_test.csv",
+  "concept": "incomplete dominance",
+  "original_benchmark_question": "A cross between two true breeding lines one with dark blue flowers and one with bright white flowers produces F1 offspring that are light blue. When the F1 progeny are selfed a 1:2:1 ratio of dark blue to light blue to white flowers is observed. What genetic phenomenon is consistent with these results?\nA. epistasis\nB. incomplete dominance\nC. codominance\nD. inbreeding depression",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "Let me work through this genetics problem step-by-step.\n\n**Given information:**\n- P generation: Dark blue flowers \u00d7 Bright white flowers (both true breeding)\n- F1 generation: ALL light blue flowers\n- F2 generation (from F1 selfing): 1 dark blue : 2 light blue : 1 white\n\n**Analysis:**\n\n1. **True breeding lines** mean both parents are homozygous\n   - Dark blue parent: AA\n   - White parent: aa\n\n2. **F1 offspring are all light blue** (intermediate phenotype)\n   - This means F1 genotype is Aa\n   - The phenotype is intermediate between the two parents\n\n3. **F2 ratio of 1:2:1**\n   - From Aa \u00d7 Aa cross:\n   - AA (1) : Aa (2) : aa (1)\n   - Dark blue (1) : Light blue (2) : White (1)\n\n**Evaluating each option:**\n\nA. **Epistasis** - This involves interaction between different genes where one gene masks the expression of another. We only see a simple 1:2:1 ratio suggesting a single gene. Not consistent.\n\nB. **Incomplete dominance** - This occurs when the heterozygote shows an intermediate phenotype between the two homozygotes. The F1 (Aa) shows light blue, which is intermediate between dark blue (AA) and white (aa). The 1:2:1 ratio perfectly matches this pattern.\n\nC. **Codominance** - This occurs when both alleles are fully expressed simultaneously (like AB blood type). We would see both parental phenotypes expressed together, not a blended intermediate. Not consistent.\n\nD. **Inbreeding depression** - This refers to reduced fitness from mating closely related individuals. Not relevant to this flower color pattern.\n\nThe intermediate phenotype in F1 and the 1:2:1 phenotypic ratio in F2 are classic indicators of incomplete dominance.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

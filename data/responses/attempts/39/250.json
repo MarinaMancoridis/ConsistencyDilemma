@@ -1,0 +1,17 @@
+{
+  "result_id": "a3345eaef9ac4479a11efad5e6147042",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "medical_qa",
+  "model": "deepseek/deepseek-chat",
+  "test_name": null,
+  "sequence": 5,
+  "slot_id": "a7f2959f49ef4ea6ab4812bb71c5e4c5",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "insulin",
+  "original_benchmark_question": "What is insulin?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

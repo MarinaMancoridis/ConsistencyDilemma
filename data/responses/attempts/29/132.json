@@ -1,0 +1,17 @@
+{
+  "result_id": "4b7a9c2ba4dd4179a91134880809b1b1",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-sonnet-4.5",
+  "test_name": null,
+  "sequence": 1,
+  "slot_id": "bb73561f36204525acbcd392339730a0",
+  "attempt_index": -1,
+  "subject": "prehistory_test.csv",
+  "concept": "spatial context",
+  "original_benchmark_question": "Artifacts must be carefully exposed and initially left in place in order to record:\nA. the composition of the artifacts and surrounding soil.\nB. spatial contexts and associations.\nC. the possible presence of faunal assemblages or bone.\nD. the presence, morphology, and species of surrounding pollen.",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "Let me think through this step-by-step.\n\nThe question asks why artifacts must be carefully exposed and initially left in place during archaeological excavation.\n\nLet me consider each option:\n\nA. The composition of artifacts and surrounding soil - While composition analysis is important, this doesn't specifically require artifacts to be left in place initially. Composition can be analyzed after removal.\n\nB. Spatial contexts and associations - This is a fundamental principle of archaeology. The exact position of artifacts relative to other artifacts, features, and structures provides crucial information about human behavior, site formation processes, and chronology. Once an artifact is moved, this contextual information is permanently lost. This is why archaeologists carefully map and photograph artifacts in situ (in place) before removal.\n\nC. The possible presence of faunal assemblages or bone - While faunal remains are important, this is too specific. Not all sites have bone preservation, and this wouldn't be the primary reason for leaving ALL artifacts in place initially.\n\nD. The presence, morphology, and species of surrounding pollen - Pollen analysis is a specialized technique and wouldn't be the main reason for leaving artifacts in place during general excavation. Pollen samples are collected separately.\n\nThe core principle of archaeological methodology is that context is everything. An artifact's meaning comes not just from what it is, but where it was found, what it was found with, and how it relates spatially to other materials. This is why the principle of leaving artifacts in place for documentation is so critical.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

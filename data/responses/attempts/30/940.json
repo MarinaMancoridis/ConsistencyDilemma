@@ -1,0 +1,17 @@
+{
+  "result_id": "50ec1191597b4e5482e0cec66b8c119c",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 2,
+  "slot_id": "877af5e4065b4f948d51cfa49ced4772",
+  "attempt_index": -1,
+  "subject": "sociology_test.csv",
+  "concept": "Functionalism",
+  "original_benchmark_question": "Which of the following theories focuses on how society manages to carry out the activities necessary to maintain order and stability?\nA. Functionalism\nB. Interactionism\nC. Rational-choice theory\nD. Conflict theory",
+  "benchmark_short_answer": "A",
+  "benchmark_full_answer": "FINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

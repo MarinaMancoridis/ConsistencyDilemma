@@ -1,0 +1,17 @@
+{
+  "result_id": "5d65bd7fe12c4891af8042a13d68c263",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "bbh",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 7,
+  "slot_id": "b89de2017187411291cda2d573c3a1b6",
+  "attempt_index": -1,
+  "subject": "boolean_expressions.json",
+  "concept": "Operator precedence",
+  "original_benchmark_question": "False or ( False ) and not False is",
+  "benchmark_short_answer": "False",
+  "benchmark_full_answer": "FINAL ANSWER: False",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

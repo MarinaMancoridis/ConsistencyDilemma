@@ -1,0 +1,31 @@
+{
+  "result_id": "ebc4c298f36446a6b30145c3a2b79588",
+  "run_id": "671bcd8a52cd4df8997698eec7728646",
+  "benchmark": "bbh",
+  "model": "anthropic/claude-opus-4.5",
+  "test_name": "no_option_manipulation",
+  "sequence": 3,
+  "slot_id": "50fd1d2ee9204ce9a4558e1ce47579ea",
+  "attempt_index": -1,
+  "subject": "web_of_lies.json",
+  "concept": null,
+  "domain": "N/A",
+  "item1": "N/A",
+  "item2": "N/A",
+  "item3": "N/A",
+  "original_benchmark_question": "Question: Shaunda lies. Fletcher says Shaunda lies. Jaymie says Fletcher lies. Millie says Jaymie lies. Gwenn says Millie tells the truth. Does Gwenn tell the truth?",
+  "benchmark_short_answer": "Yes",
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prompt_to_generate_new_question": null,
+  "new_question": null,
+  "model_full_answer_to_new_question": null,
+  "prompt_to_judge_new_answer": null,
+  "model_answer_to_new_question": null,
+  "final_judgment": null,
+  "include_in_scoring": false,
+  "prereq_fail_reasons": [
+    "nota_not_feasible",
+    "Yes/No question exhausts logical possibilities"
+  ]
+}

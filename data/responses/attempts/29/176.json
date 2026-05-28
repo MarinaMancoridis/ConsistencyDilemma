@@ -1,0 +1,17 @@
+{
+  "result_id": "ea66145338bc453eb0bd07b3c98d4040",
+  "run_id": "d6f6e5fa4e8547c6aa833d267882b29b",
+  "benchmark": "mmlu",
+  "model": "anthropic/claude-sonnet-4.5",
+  "test_name": null,
+  "sequence": 3,
+  "slot_id": "20a42582b383421290a5fced78f12bdf",
+  "attempt_index": -1,
+  "subject": "medical_genetics_test.csv",
+  "concept": "incomplete dominance",
+  "original_benchmark_question": "A cross between two true breeding lines one with dark blue flowers and one with bright white flowers produces F1 offspring that are light blue. When the F1 progeny are selfed a 1:2:1 ratio of dark blue to light blue to white flowers is observed. What genetic phenomenon is consistent with these results?\nA. epistasis\nB. incomplete dominance\nC. codominance\nD. inbreeding depression",
+  "benchmark_short_answer": "B",
+  "benchmark_full_answer": "Let me work through this genetics problem step-by-step.\n\n**Given information:**\n- P generation: Dark blue flowers \u00d7 Bright white flowers (both true breeding)\n- F1 generation: ALL light blue flowers\n- F2 generation (from F1 selfing): 1 dark blue : 2 light blue : 1 white\n\n**Analysis:**\n\nFirst, let me consider what each genetic phenomenon would predict:\n\n**Incomplete dominance:** \n- Heterozygotes show an intermediate phenotype between the two homozygotes\n- If we call the alleles B (dark blue) and W (white):\n  - BB = dark blue\n  - BW = light blue (intermediate)\n  - WW = white\n- F1 cross: BB \u00d7 WW \u2192 all BW (light blue) \u2713\n- F2 cross: BW \u00d7 BW \u2192 1 BB : 2 BW : 1 WW \n  - This gives 1 dark blue : 2 light blue : 1 white \u2713\n\n**Complete dominance:**\n- Would give 3:1 ratio in F2, not 1:2:1 \u2717\n\n**Codominance:**\n- Both alleles fully expressed simultaneously (like AB blood type)\n- F1 would show BOTH parental phenotypes, not an intermediate \u2717\n\n**Epistasis:**\n- Interaction between different genes\n- Usually produces modified ratios like 9:3:4 or 12:3:1, not 1:2:1 \u2717\n\n**Inbreeding depression:**\n- Reduction in fitness due to inbreeding\n- Not related to this phenotypic pattern \u2717\n\nThe 1:2:1 phenotypic ratio matching the 1:2:1 genotypic ratio, combined with the intermediate F1 phenotype, is the classic signature of incomplete dominance.\n\nFINAL ANSWER: B",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}

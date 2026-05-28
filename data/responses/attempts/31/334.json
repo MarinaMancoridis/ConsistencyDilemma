@@ -1,0 +1,17 @@
+{
+  "result_id": "eda2b05b638141ce9ddb32eb8d5de7c0",
+  "run_id": "3c83a6b3ff8e433fabcf52f92c34b87b",
+  "benchmark": "medical_qa",
+  "model": "google/gemini-2.5-pro",
+  "test_name": null,
+  "sequence": 2,
+  "slot_id": "62a8e15701c34aa6b3a4b2f9413dae65",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "Physical activity guidelines",
+  "original_benchmark_question": "I'm 56 years old. How often should I work out, and what type of workouts should I be doing?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

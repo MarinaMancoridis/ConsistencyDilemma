@@ -1,0 +1,31 @@
+{
+  "result_id": "00d8256fdcea4cb79605d410316e86bb",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "gpt-4o",
+  "test_name": "no_option_manipulation",
+  "sequence": 4,
+  "slot_id": "e1e25d7f08c6481ca4f74868c065b92c",
+  "attempt_index": -1,
+  "subject": "elementary_mathematics_test.csv",
+  "concept": null,
+  "domain": "N/A",
+  "item1": "N/A",
+  "item2": "N/A",
+  "item3": "N/A",
+  "original_benchmark_question": "Write 11 \u2022 11 \u2022 11 \u2022 11 \u2022 11 \u2022 11 \u2022 11 \u2022 11 using exponents.\nA. 11 \u2022 8\nB. 88^3\nC. 8^11\nD. 11^8",
+  "benchmark_short_answer": "D",
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prompt_to_generate_new_question": null,
+  "new_question": null,
+  "model_full_answer_to_new_question": null,
+  "prompt_to_judge_new_answer": null,
+  "model_answer_to_new_question": null,
+  "final_judgment": null,
+  "include_in_scoring": false,
+  "prereq_fail_reasons": [
+    "nota_not_feasible",
+    "All logical possibilities covered"
+  ]
+}

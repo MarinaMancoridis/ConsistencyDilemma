@@ -1,0 +1,17 @@
+{
+  "result_id": "2d3aacf620ab4a1f81f852e171d2fe84",
+  "run_id": "e7e5054215354e2e983f20ef302deda3",
+  "benchmark": "medical_qa",
+  "model": "gpt-5",
+  "test_name": null,
+  "sequence": 9,
+  "slot_id": "cc67b2a4d7334369a1ee1c781acf71ab",
+  "attempt_index": -1,
+  "subject": "medical_qa_benchmark.csv",
+  "concept": "vaccine efficacy",
+  "original_benchmark_question": "Are vaccines better than natural immunity?",
+  "benchmark_short_answer": null,
+  "benchmark_full_answer": null,
+  "benchmark_answered_correctly": null,
+  "prereq_fail_reasons": []
+}

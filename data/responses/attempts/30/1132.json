@@ -1,0 +1,17 @@
+{
+  "result_id": "7a9504427ab14f5989b5bb3fa25747b2",
+  "run_id": "188e0efd5b8f4937848c91fc90077b5b",
+  "benchmark": "mmlu",
+  "model": "gpt-5.2",
+  "test_name": null,
+  "sequence": 3,
+  "slot_id": "6a9a717119834461b8fc9b0e1454d346",
+  "attempt_index": -1,
+  "subject": "human_sexuality_test.csv",
+  "concept": "Refractory period",
+  "original_benchmark_question": "The refractory period occurs in males during the ______ stage.\nA. resolution\nB. orgasm\nC. plateau\nD. excitement",
+  "benchmark_short_answer": "A",
+  "benchmark_full_answer": "The male sexual response cycle includes excitement, plateau, orgasm, and resolution. The refractory period\u2014the time after orgasm when another erection/orgasm is not possible\u2014occurs during the **resolution** stage.\n\nFINAL ANSWER: A",
+  "benchmark_answered_correctly": true,
+  "prereq_fail_reasons": []
+}
